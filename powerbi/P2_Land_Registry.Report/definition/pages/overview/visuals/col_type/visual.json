@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_property_type.property_type_name",
-              "nativeQueryRef": "property_type_name"
+              "nativeQueryRef": "property_type_name",
+              "displayName": "Property type"
             }
           ]
         },

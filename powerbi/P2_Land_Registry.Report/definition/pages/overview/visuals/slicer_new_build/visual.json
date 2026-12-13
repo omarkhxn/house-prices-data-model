@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_new_build.new_build_name",
-              "nativeQueryRef": "new_build_name"
+              "nativeQueryRef": "new_build_name",
+              "displayName": "New build or existing"
             }
           ]
         }
@@ -64,6 +65,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

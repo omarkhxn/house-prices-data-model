@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_date.year_month",
-              "nativeQueryRef": "year_month"
+              "nativeQueryRef": "year_month",
+              "displayName": "Month"
             }
           ]
         },

@@ -130,8 +130,17 @@ def meas(prop):
     return {"Measure": {"Expression": {"SourceRef": {"Entity": "fact_sales"}}, "Property": prop}}
 
 
+# 13 Dec 2026, seen in Power BI Desktop 2.160: without a display name, slicer headers and axis titles showed the raw
+# column names (property_type_name, year_month, district_name). Measures already have readable names.
+DISPLAY = {"year": "Year", "property_type_name": "Property type", "new_build_name": "New build or existing",
+           "tenure_name": "Tenure", "year_month": "Month", "district_name": "District"}
+
+
 def proj(field, table, prop):
-    return {"field": field, "queryRef": f"{table}.{prop}", "nativeQueryRef": prop}
+    p = {"field": field, "queryRef": f"{table}.{prop}", "nativeQueryRef": prop}
+    if prop in DISPLAY:
+        p["displayName"] = DISPLAY[prop]
+    return p
 
 
 def lit(v):
@@ -175,7 +184,8 @@ def build_report():
         "$schema": f"{SCHEMA}/page/2.0.0/schema.json", "name": "overview",
         "displayName": "North West house prices 2022-2024", "displayOption": "FitToPage", "height": 720, "width": 1280}, indent=2) + "\n")
 
-    dropdown = {"data": [{"properties": {"mode": lit("'Dropdown'")}}]}
+    # the slicer's title already names it, so its header (the field name again) is hidden
+    dropdown = {"data": [{"properties": {"mode": lit("'Dropdown'")}}], "header": [{"properties": {"show": lit("false")}}]}
     by_growth_desc = (meas("Price Growth Full Period %"), "Descending")
     by_fixed_desc = (meas("Price Growth Fixed Mix %"), "Descending")
     visuals = [
@@ -201,7 +211,7 @@ def build_report():
         visual("bar_fixed_mix", "clusteredBarChart", 16, 458, 408, 250, 8, {
             "Category": [(col("dim_location", "district_name"), "dim_location", "district_name")],
             "Y": [(meas("Price Growth Fixed Mix %"), "fact_sales", "Price Growth Fixed Mix %")]},
-               title="The answer: median price growth at a fixed mix of property types", sort=by_fixed_desc),
+               title="The answer: price growth at a fixed home mix", sort=by_fixed_desc),
         visual("bar_growth", "clusteredBarChart", 440, 458, 408, 250, 9, {
             "Category": [(col("dim_location", "district_name"), "dim_location", "district_name")],
             "Y": [(meas("Price Growth Full Period %"), "fact_sales", "Price Growth Full Period %")]},

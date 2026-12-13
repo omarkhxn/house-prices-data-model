@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_location.district_name",
-              "nativeQueryRef": "district_name"
+              "nativeQueryRef": "district_name",
+              "displayName": "District"
             }
           ]
         },
@@ -84,7 +85,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'The answer: median price growth at a fixed mix of property types'"
+                  "Value": "'The answer: price growth at a fixed home mix'"
                 }
               }
             }

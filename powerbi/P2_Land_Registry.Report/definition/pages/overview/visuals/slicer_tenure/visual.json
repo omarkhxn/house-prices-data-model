@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_tenure.tenure_name",
-              "nativeQueryRef": "tenure_name"
+              "nativeQueryRef": "tenure_name",
+              "displayName": "Tenure"
             }
           ]
         }
@@ -64,6 +65,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

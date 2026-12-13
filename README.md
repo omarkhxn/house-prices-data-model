@@ -10,6 +10,12 @@
 **Short answer, from `REPORT.md`:** the region's median price rose 5.3% from 2022 to 2024. Preston has the highest headline rise (+16.0%), but at a fixed mix of property types it rises +7.7% and ranks number 4. The fixed-mix leaders are West Lancashire (+9.1%), Rossendale (+8.8%) and Blackburn with Darwen (+8.0%).
 <!-- ANSWER:END -->
 
+## The dashboard
+
+![The Power BI report page, refreshed from the model CSVs](docs/dashboard.png)
+
+Opened in Power BI Desktop (version 2.160, Windows) on 13 December 2026 and refreshed from the CSVs in `model/`. Then all 38 values in `checks/EXPECTED_NUMBERS.md` were read from Power BI's own engine with DAX queries: 38 of 38 match. To repeat this check, open the `.pbip` in Power BI Desktop and run `powershell -ExecutionPolicy Bypass -File tools\pbi_check\check_expected.ps1 -Refresh`. It prints PASS or FAIL for each value. Changing one expected value on purpose makes it fail, so it can catch a wrong number.
+
 ## Rebuild everything with one command
 
 You need Python 3.9 or newer. The only package is `duckdb`.
@@ -55,7 +61,8 @@ The Power BI project reads the CSVs through a parameter called `DataFolder`. The
 | `checks/EXPECTED_NUMBERS.md` | Values the dashboard must show (computed by SQL, not by Power BI). |
 | `findings/` | The result tables behind `REPORT.md` as CSV and JSON. |
 | `powerbi/` | The Power BI project (PBIP): semantic model in TMDL, one report page in PBIR. |
-| `tools/` | Optional tools: the TMDL parser check and the ONS file extractor. |
+| `tools/` | Optional tools: the Power BI number check, the TMDL parser check and the ONS file extractor. |
+| `docs/` | The dashboard screenshot. |
 
 ## What is checked, and how
 
@@ -71,7 +78,7 @@ Last run: 33 of 33 data-quality checks pass, and the self-test caught 14 of 14 d
 | The fixed-mix method is computed correctly | Check W01 recomputes it in Python with exact fractions, and a known-bad variant must fail. |
 | The Power BI report files follow Microsoft's format | `python scripts/validate_pbip_schemas.py --selftest` (needs `pip install jsonschema referencing` and internet) validates every JSON file against Microsoft's published schemas and shows three broken copies being rejected. |
 | The model files are valid TMDL | `python tools/tmdl_check/selftest.py` (needs the .NET 8 SDK) loads the model with Microsoft's TMDL parser (Microsoft.AnalysisServices 19.84.1) and shows three broken copies being rejected. It does not check that the DAX or Power Query logic is right. |
-| The DAX measures return the numbers in `checks/EXPECTED_NUMBERS.md` | Run the tests in that file in Power BI Desktop. The expected numbers were computed with SQL, which follows the same definitions. |
+| The DAX measures return the numbers in `checks/EXPECTED_NUMBERS.md` | `tools/pbi_check/check_expected.ps1` queries the open Power BI Desktop file and compares all 38 values. The expected numbers were computed with SQL, which follows the same definitions. Last run: 38 of 38 pass (13 December 2026). |
 
 ## Credits and licence
 

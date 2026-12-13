@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_location.district_name",
-              "nativeQueryRef": "district_name"
+              "nativeQueryRef": "district_name",
+              "displayName": "District"
             },
             {
               "field": {

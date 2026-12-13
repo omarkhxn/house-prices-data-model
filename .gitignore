@@ -1,0 +1,5 @@
+study/
+tools/tmdl_check/bin/
+tools/tmdl_check/obj/
+__pycache__/
+.venv/

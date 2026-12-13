@@ -1,0 +1,1 @@
+expression DataFolder = "C:\path\to\p2-data-model\model" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

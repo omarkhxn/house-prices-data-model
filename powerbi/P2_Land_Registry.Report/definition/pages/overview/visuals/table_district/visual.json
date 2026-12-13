@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "table_district",
+  "position": {
+    "x": 864,
+    "y": 458,
+    "z": 10,
+    "height": 250,
+    "width": 400,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_location"
+                    }
+                  },
+                  "Property": "district_name"
+                }
+              },
+              "queryRef": "dim_location.district_name",
+              "nativeQueryRef": "district_name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "Sales Count"
+                }
+              },
+              "queryRef": "fact_sales.Sales Count",
+              "nativeQueryRef": "Sales Count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "Median Price"
+                }
+              },
+              "queryRef": "fact_sales.Median Price",
+              "nativeQueryRef": "Median Price"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "Median Price YoY %"
+                }
+              },
+              "queryRef": "fact_sales.Median Price YoY %",
+              "nativeQueryRef": "Median Price YoY %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "Price Growth Fixed Mix %"
+                }
+              },
+              "queryRef": "fact_sales.Price Growth Fixed Mix %",
+              "nativeQueryRef": "Price Growth Fixed Mix %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_sales"
+                    }
+                  },
+                  "Property": "Median Price vs Region %"
+                }
+              },
+              "queryRef": "fact_sales.Median Price vs Region %",
+              "nativeQueryRef": "Median Price vs Region %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'District detail'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

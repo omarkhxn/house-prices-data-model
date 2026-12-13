@@ -1,0 +1,5 @@
+district_name,year,new_build_name,sales_count,median_price,share_pct
+Preston,2022,Existing property,1942,159475.0,73.0
+Preston,2022,New build,718,264995.0,27.0
+Preston,2024,Existing property,1633,178000.0,76.3
+Preston,2024,New build,506,299972.5,23.7

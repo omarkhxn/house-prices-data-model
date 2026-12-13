@@ -1,0 +1,2179 @@
+{
+  "region_by_year": [
+    {
+      "year": 2022,
+      "sales_count": 114370,
+      "total_value": 28342266778,
+      "average_price": 247812.0,
+      "median_price": 208995.0
+    },
+    {
+      "year": 2023,
+      "sales_count": 91418,
+      "total_value": 22795234264,
+      "average_price": 249352.0,
+      "median_price": 210000.0
+    },
+    {
+      "year": 2024,
+      "sales_count": 97496,
+      "total_value": 25139826610,
+      "average_price": 257855.0,
+      "median_price": 220000.0
+    }
+  ],
+  "type_by_year": [
+    {
+      "property_type_name": "Detached",
+      "year": 2022,
+      "sales_count": 24702,
+      "median_price": 350000.0
+    },
+    {
+      "property_type_name": "Detached",
+      "year": 2023,
+      "sales_count": 19709,
+      "median_price": 360000.0
+    },
+    {
+      "property_type_name": "Detached",
+      "year": 2024,
+      "sales_count": 21797,
+      "median_price": 360000.0
+    },
+    {
+      "property_type_name": "Flat/maisonette",
+      "year": 2022,
+      "sales_count": 14788,
+      "median_price": 148000.0
+    },
+    {
+      "property_type_name": "Flat/maisonette",
+      "year": 2023,
+      "sales_count": 12004,
+      "median_price": 145000.0
+    },
+    {
+      "property_type_name": "Flat/maisonette",
+      "year": 2024,
+      "sales_count": 11556,
+      "median_price": 150000.0
+    },
+    {
+      "property_type_name": "Semi-detached",
+      "year": 2022,
+      "sales_count": 39445,
+      "median_price": 217000.0
+    },
+    {
+      "property_type_name": "Semi-detached",
+      "year": 2023,
+      "sales_count": 31366,
+      "median_price": 220000.0
+    },
+    {
+      "property_type_name": "Semi-detached",
+      "year": 2024,
+      "sales_count": 34792,
+      "median_price": 226000.0
+    },
+    {
+      "property_type_name": "Terraced",
+      "year": 2022,
+      "sales_count": 35435,
+      "median_price": 149500.0
+    },
+    {
+      "property_type_name": "Terraced",
+      "year": 2023,
+      "sales_count": 28339,
+      "median_price": 150000.0
+    },
+    {
+      "property_type_name": "Terraced",
+      "year": 2024,
+      "sales_count": 29351,
+      "median_price": 157000.0
+    }
+  ],
+  "district_growth": [
+    {
+      "district_name": "Preston",
+      "sales_first": 2660,
+      "sales_last": 2139,
+      "median_first": 181000.0,
+      "median_last": 210000.0,
+      "growth_pct": 16.0
+    },
+    {
+      "district_name": "Bolton",
+      "sales_first": 4016,
+      "sales_last": 3291,
+      "median_first": 180000.0,
+      "median_last": 200500.0,
+      "growth_pct": 11.4
+    },
+    {
+      "district_name": "Blackburn with Darwen",
+      "sales_first": 2084,
+      "sales_last": 2068,
+      "median_first": 150000.0,
+      "median_last": 167000.0,
+      "growth_pct": 11.3
+    },
+    {
+      "district_name": "Rochdale",
+      "sales_first": 2981,
+      "sales_last": 2441,
+      "median_first": 185000.0,
+      "median_last": 205000.0,
+      "growth_pct": 10.8
+    },
+    {
+      "district_name": "West Lancashire",
+      "sales_first": 1778,
+      "sales_last": 1637,
+      "median_first": 220000.0,
+      "median_last": 242250.0,
+      "growth_pct": 10.1
+    },
+    {
+      "district_name": "Chorley",
+      "sales_first": 1938,
+      "sales_last": 1649,
+      "median_first": 200000.0,
+      "median_last": 220000.0,
+      "growth_pct": 10.0
+    },
+    {
+      "district_name": "St. Helens",
+      "sales_first": 2642,
+      "sales_last": 2255,
+      "median_first": 170000.0,
+      "median_last": 185000.0,
+      "growth_pct": 8.8
+    },
+    {
+      "district_name": "Halton",
+      "sales_first": 1588,
+      "sales_last": 1492,
+      "median_first": 173000.0,
+      "median_last": 187500.0,
+      "growth_pct": 8.4
+    },
+    {
+      "district_name": "Knowsley",
+      "sales_first": 2081,
+      "sales_last": 1896,
+      "median_first": 180000.0,
+      "median_last": 195000.0,
+      "growth_pct": 8.3
+    },
+    {
+      "district_name": "Oldham",
+      "sales_first": 2747,
+      "sales_last": 2332,
+      "median_first": 185000.0,
+      "median_last": 200000.0,
+      "growth_pct": 8.1
+    },
+    {
+      "district_name": "Lancaster",
+      "sales_first": 2308,
+      "sales_last": 1925,
+      "median_first": 186000.0,
+      "median_last": 199000.0,
+      "growth_pct": 7.0
+    },
+    {
+      "district_name": "Tameside",
+      "sales_first": 3240,
+      "sales_last": 2799,
+      "median_first": 198250.0,
+      "median_last": 212000.0,
+      "growth_pct": 6.9
+    },
+    {
+      "district_name": "Wirral",
+      "sales_first": 5152,
+      "sales_last": 4316,
+      "median_first": 200000.0,
+      "median_last": 213500.0,
+      "growth_pct": 6.7
+    },
+    {
+      "district_name": "Liverpool",
+      "sales_first": 5746,
+      "sales_last": 4836,
+      "median_first": 160000.0,
+      "median_last": 170000.0,
+      "growth_pct": 6.3
+    },
+    {
+      "district_name": "Cumberland",
+      "sales_first": 5004,
+      "sales_last": 4459,
+      "median_first": 165000.0,
+      "median_last": 175000.0,
+      "growth_pct": 6.1
+    },
+    {
+      "district_name": "Sefton",
+      "sales_first": 4315,
+      "sales_last": 3857,
+      "median_first": 212000.0,
+      "median_last": 225000.0,
+      "growth_pct": 6.1
+    },
+    {
+      "district_name": "Rossendale",
+      "sales_first": 1212,
+      "sales_last": 1023,
+      "median_first": 174575.0,
+      "median_last": 184995.0,
+      "growth_pct": 6.0
+    },
+    {
+      "district_name": "Cheshire East",
+      "sales_first": 7983,
+      "sales_last": 6781,
+      "median_first": 283000.0,
+      "median_last": 298000.0,
+      "growth_pct": 5.3
+    },
+    {
+      "district_name": "Bury",
+      "sales_first": 2765,
+      "sales_last": 2382,
+      "median_first": 229000.0,
+      "median_last": 240000.0,
+      "growth_pct": 4.8
+    },
+    {
+      "district_name": "Manchester",
+      "sales_first": 6043,
+      "sales_last": 4998,
+      "median_first": 243318.0,
+      "median_last": 255000.0,
+      "growth_pct": 4.8
+    },
+    {
+      "district_name": "Trafford",
+      "sales_first": 3344,
+      "sales_last": 3113,
+      "median_first": 340000.0,
+      "median_last": 356000.0,
+      "growth_pct": 4.7
+    },
+    {
+      "district_name": "Fylde",
+      "sales_first": 1853,
+      "sales_last": 1452,
+      "median_first": 232500.0,
+      "median_last": 242000.0,
+      "growth_pct": 4.1
+    },
+    {
+      "district_name": "Cheshire West and Chester",
+      "sales_first": 6040,
+      "sales_last": 5176,
+      "median_first": 250000.0,
+      "median_last": 260000.0,
+      "growth_pct": 4.0
+    },
+    {
+      "district_name": "Pendle",
+      "sales_first": 1552,
+      "sales_last": 1296,
+      "median_first": 135975.0,
+      "median_last": 139950.0,
+      "growth_pct": 2.9
+    },
+    {
+      "district_name": "Wigan",
+      "sales_first": 5432,
+      "sales_last": 4472,
+      "median_first": 185000.0,
+      "median_last": 190000.0,
+      "growth_pct": 2.7
+    },
+    {
+      "district_name": "Stockport",
+      "sales_first": 4656,
+      "sales_last": 4238,
+      "median_first": 290000.0,
+      "median_last": 296000.0,
+      "growth_pct": 2.1
+    },
+    {
+      "district_name": "Hyndburn",
+      "sales_first": 1349,
+      "sales_last": 1140,
+      "median_first": 130000.0,
+      "median_last": 132500.0,
+      "growth_pct": 1.9
+    },
+    {
+      "district_name": "Wyre",
+      "sales_first": 2279,
+      "sales_last": 1929,
+      "median_first": 194950.0,
+      "median_last": 197000.0,
+      "growth_pct": 1.1
+    },
+    {
+      "district_name": "Westmorland and Furness",
+      "sales_first": 4291,
+      "sales_last": 3552,
+      "median_first": 240000.0,
+      "median_last": 242161.0,
+      "growth_pct": 0.9
+    },
+    {
+      "district_name": "Burnley",
+      "sales_first": 1718,
+      "sales_last": 1490,
+      "median_first": 130000.0,
+      "median_last": 130500.0,
+      "growth_pct": 0.4
+    },
+    {
+      "district_name": "Blackpool",
+      "sales_first": 2608,
+      "sales_last": 2015,
+      "median_first": 135000.0,
+      "median_last": 135000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "South Ribble",
+      "sales_first": 2297,
+      "sales_last": 1838,
+      "median_first": 209995.0,
+      "median_last": 210000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Warrington",
+      "sales_first": 3349,
+      "sales_last": 2675,
+      "median_first": 250000.0,
+      "median_last": 250000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Ribble Valley",
+      "sales_first": 1248,
+      "sales_last": 1086,
+      "median_first": 266995.0,
+      "median_last": 266250.0,
+      "growth_pct": -0.3
+    },
+    {
+      "district_name": "Salford",
+      "sales_first": 4071,
+      "sales_last": 3448,
+      "median_first": 229000.0,
+      "median_last": 225000.0,
+      "growth_pct": -1.7
+    }
+  ],
+  "district_growth_fixed_mix": [
+    {
+      "area_type": "region",
+      "district_name": "North West (all districts)",
+      "median_first": 208995.0,
+      "median_last_fixed_mix": 216595.0,
+      "fixed_mix_growth_pct": 3.6,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "West Lancashire",
+      "median_first": 220000.0,
+      "median_last_fixed_mix": 240000.0,
+      "fixed_mix_growth_pct": 9.1,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Rossendale",
+      "median_first": 174575.0,
+      "median_last_fixed_mix": 190000.0,
+      "fixed_mix_growth_pct": 8.8,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Blackburn with Darwen",
+      "median_first": 150000.0,
+      "median_last_fixed_mix": 162000.0,
+      "fixed_mix_growth_pct": 8.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Preston",
+      "median_first": 181000.0,
+      "median_last_fixed_mix": 195000.0,
+      "fixed_mix_growth_pct": 7.7,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Chorley",
+      "median_first": 200000.0,
+      "median_last_fixed_mix": 215000.0,
+      "fixed_mix_growth_pct": 7.5,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Cheshire East",
+      "median_first": 283000.0,
+      "median_last_fixed_mix": 303000.0,
+      "fixed_mix_growth_pct": 7.1,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Rochdale",
+      "median_first": 185000.0,
+      "median_last_fixed_mix": 198000.0,
+      "fixed_mix_growth_pct": 7.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Liverpool",
+      "median_first": 160000.0,
+      "median_last_fixed_mix": 170000.0,
+      "fixed_mix_growth_pct": 6.3,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Bolton",
+      "median_first": 180000.0,
+      "median_last_fixed_mix": 191000.0,
+      "fixed_mix_growth_pct": 6.1,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "St. Helens",
+      "median_first": 170000.0,
+      "median_last_fixed_mix": 180000.0,
+      "fixed_mix_growth_pct": 5.9,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Knowsley",
+      "median_first": 180000.0,
+      "median_last_fixed_mix": 190000.0,
+      "fixed_mix_growth_pct": 5.6,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Wirral",
+      "median_first": 200000.0,
+      "median_last_fixed_mix": 210000.0,
+      "fixed_mix_growth_pct": 5.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Tameside",
+      "median_first": 198250.0,
+      "median_last_fixed_mix": 208000.0,
+      "fixed_mix_growth_pct": 4.9,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Manchester",
+      "median_first": 243318.0,
+      "median_last_fixed_mix": 255000.0,
+      "fixed_mix_growth_pct": 4.8,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Cheshire West and Chester",
+      "median_first": 250000.0,
+      "median_last_fixed_mix": 260000.0,
+      "fixed_mix_growth_pct": 4.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Halton",
+      "median_first": 173000.0,
+      "median_last_fixed_mix": 180000.0,
+      "fixed_mix_growth_pct": 4.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Oldham",
+      "median_first": 185000.0,
+      "median_last_fixed_mix": 192000.0,
+      "fixed_mix_growth_pct": 3.8,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Sefton",
+      "median_first": 212000.0,
+      "median_last_fixed_mix": 220000.0,
+      "fixed_mix_growth_pct": 3.8,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Fylde",
+      "median_first": 232500.0,
+      "median_last_fixed_mix": 240000.0,
+      "fixed_mix_growth_pct": 3.2,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Lancaster",
+      "median_first": 186000.0,
+      "median_last_fixed_mix": 192000.0,
+      "fixed_mix_growth_pct": 3.2,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Bury",
+      "median_first": 229000.0,
+      "median_last_fixed_mix": 236000.0,
+      "fixed_mix_growth_pct": 3.1,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Cumberland",
+      "median_first": 165000.0,
+      "median_last_fixed_mix": 170000.0,
+      "fixed_mix_growth_pct": 3.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Ribble Valley",
+      "median_first": 266995.0,
+      "median_last_fixed_mix": 275000.0,
+      "fixed_mix_growth_pct": 3.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Pendle",
+      "median_first": 135975.0,
+      "median_last_fixed_mix": 139950.0,
+      "fixed_mix_growth_pct": 2.9,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Trafford",
+      "median_first": 340000.0,
+      "median_last_fixed_mix": 350000.0,
+      "fixed_mix_growth_pct": 2.9,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Wigan",
+      "median_first": 185000.0,
+      "median_last_fixed_mix": 190000.0,
+      "fixed_mix_growth_pct": 2.7,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Burnley",
+      "median_first": 130000.0,
+      "median_last_fixed_mix": 132995.0,
+      "fixed_mix_growth_pct": 2.3,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Stockport",
+      "median_first": 290000.0,
+      "median_last_fixed_mix": 292500.0,
+      "fixed_mix_growth_pct": 0.9,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Warrington",
+      "median_first": 250000.0,
+      "median_last_fixed_mix": 252000.0,
+      "fixed_mix_growth_pct": 0.8,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Hyndburn",
+      "median_first": 130000.0,
+      "median_last_fixed_mix": 130000.0,
+      "fixed_mix_growth_pct": 0.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "South Ribble",
+      "median_first": 209995.0,
+      "median_last_fixed_mix": 210000.0,
+      "fixed_mix_growth_pct": 0.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Westmorland and Furness",
+      "median_first": 240000.0,
+      "median_last_fixed_mix": 240000.0,
+      "fixed_mix_growth_pct": 0.0,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Wyre",
+      "median_first": 194950.0,
+      "median_last_fixed_mix": 192000.0,
+      "fixed_mix_growth_pct": -1.5,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Salford",
+      "median_first": 229000.0,
+      "median_last_fixed_mix": 225000.0,
+      "fixed_mix_growth_pct": -1.7,
+      "first_year_sales_covered_pct": 100.0
+    },
+    {
+      "area_type": "district",
+      "district_name": "Blackpool",
+      "median_first": 135000.0,
+      "median_last_fixed_mix": 132500.0,
+      "fixed_mix_growth_pct": -1.9,
+      "first_year_sales_covered_pct": 100.0
+    }
+  ],
+  "type_growth": [
+    {
+      "property_type_name": "Terraced",
+      "median_first": 149500.0,
+      "median_last": 157000.0,
+      "growth_pct": 5.0,
+      "sales_first": 35435,
+      "sales_last": 29351
+    },
+    {
+      "property_type_name": "Semi-detached",
+      "median_first": 217000.0,
+      "median_last": 226000.0,
+      "growth_pct": 4.1,
+      "sales_first": 39445,
+      "sales_last": 34792
+    },
+    {
+      "property_type_name": "Detached",
+      "median_first": 350000.0,
+      "median_last": 360000.0,
+      "growth_pct": 2.9,
+      "sales_first": 24702,
+      "sales_last": 21797
+    },
+    {
+      "property_type_name": "Flat/maisonette",
+      "median_first": 148000.0,
+      "median_last": 150000.0,
+      "growth_pct": 1.4,
+      "sales_first": 14788,
+      "sales_last": 11556
+    }
+  ],
+  "new_build_by_year": [
+    {
+      "year": 2022,
+      "new_build_name": "Existing property",
+      "sales_count": 101094,
+      "median_price": 196000.0
+    },
+    {
+      "year": 2022,
+      "new_build_name": "New build",
+      "sales_count": 13276,
+      "median_price": 275995.0
+    },
+    {
+      "year": 2023,
+      "new_build_name": "Existing property",
+      "sales_count": 80713,
+      "median_price": 197000.0
+    },
+    {
+      "year": 2023,
+      "new_build_name": "New build",
+      "sales_count": 10705,
+      "median_price": 290995.0
+    },
+    {
+      "year": 2024,
+      "new_build_name": "Existing property",
+      "sales_count": 88224,
+      "median_price": 210000.0
+    },
+    {
+      "year": 2024,
+      "new_build_name": "New build",
+      "sales_count": 9272,
+      "median_price": 302850.0
+    }
+  ],
+  "yoy_region": [
+    {
+      "year": 2022,
+      "median_price": 208995.0,
+      "median_yoy_pct": null,
+      "sales_count": 114370,
+      "sales_yoy_pct": null
+    },
+    {
+      "year": 2023,
+      "median_price": 210000.0,
+      "median_yoy_pct": 0.5,
+      "sales_count": 91418,
+      "sales_yoy_pct": -20.1
+    },
+    {
+      "year": 2024,
+      "median_price": 220000.0,
+      "median_yoy_pct": 4.8,
+      "sales_count": 97496,
+      "sales_yoy_pct": 6.6
+    }
+  ],
+  "district_type_growth": [
+    {
+      "district_name": "Halton",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 113,
+      "sales_last": 107,
+      "median_first": 95000.0,
+      "median_last": 120000.0,
+      "growth_pct": 26.3
+    },
+    {
+      "district_name": "Manchester",
+      "property_type_name": "Detached",
+      "sales_first": 229,
+      "sales_last": 184,
+      "median_first": 350000.0,
+      "median_last": 408500.0,
+      "growth_pct": 16.7
+    },
+    {
+      "district_name": "Rochdale",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 154,
+      "sales_last": 105,
+      "median_first": 102725.0,
+      "median_last": 118500.0,
+      "growth_pct": 15.4
+    },
+    {
+      "district_name": "Fylde",
+      "property_type_name": "Terraced",
+      "sales_first": 326,
+      "sales_last": 228,
+      "median_first": 160000.0,
+      "median_last": 179000.0,
+      "growth_pct": 11.9
+    },
+    {
+      "district_name": "West Lancashire",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 123,
+      "sales_last": 101,
+      "median_first": 116500.0,
+      "median_last": 129950.0,
+      "growth_pct": 11.5
+    },
+    {
+      "district_name": "West Lancashire",
+      "property_type_name": "Detached",
+      "sales_first": 612,
+      "sales_last": 588,
+      "median_first": 341997.5,
+      "median_last": 380000.0,
+      "growth_pct": 11.1
+    },
+    {
+      "district_name": "Lancaster",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 373,
+      "sales_last": 241,
+      "median_first": 110000.0,
+      "median_last": 122000.0,
+      "growth_pct": 10.9
+    },
+    {
+      "district_name": "Oldham",
+      "property_type_name": "Terraced",
+      "sales_first": 1247,
+      "sales_last": 965,
+      "median_first": 142000.0,
+      "median_last": 157000.0,
+      "growth_pct": 10.6
+    },
+    {
+      "district_name": "Knowsley",
+      "property_type_name": "Detached",
+      "sales_first": 463,
+      "sales_last": 496,
+      "median_first": 285000.0,
+      "median_last": 315000.0,
+      "growth_pct": 10.5
+    },
+    {
+      "district_name": "Knowsley",
+      "property_type_name": "Terraced",
+      "sales_first": 584,
+      "sales_last": 486,
+      "median_first": 125000.0,
+      "median_last": 137625.0,
+      "growth_pct": 10.1
+    },
+    {
+      "district_name": "Pendle",
+      "property_type_name": "Semi-detached",
+      "sales_first": 335,
+      "sales_last": 280,
+      "median_first": 175000.0,
+      "median_last": 191750.0,
+      "growth_pct": 9.6
+    },
+    {
+      "district_name": "Cumberland",
+      "property_type_name": "Terraced",
+      "sales_first": 1732,
+      "sales_last": 1466,
+      "median_first": 110000.0,
+      "median_last": 119975.0,
+      "growth_pct": 9.1
+    },
+    {
+      "district_name": "Rochdale",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1137,
+      "sales_last": 914,
+      "median_first": 202000.0,
+      "median_last": 220000.0,
+      "growth_pct": 8.9
+    },
+    {
+      "district_name": "Lancaster",
+      "property_type_name": "Detached",
+      "sales_first": 393,
+      "sales_last": 385,
+      "median_first": 340000.0,
+      "median_last": 369995.0,
+      "growth_pct": 8.8
+    },
+    {
+      "district_name": "Bolton",
+      "property_type_name": "Terraced",
+      "sales_first": 1515,
+      "sales_last": 1089,
+      "median_first": 138000.0,
+      "median_last": 150000.0,
+      "growth_pct": 8.7
+    },
+    {
+      "district_name": "Rossendale",
+      "property_type_name": "Terraced",
+      "sales_first": 580,
+      "sales_last": 525,
+      "median_first": 138000.0,
+      "median_last": 150000.0,
+      "growth_pct": 8.7
+    },
+    {
+      "district_name": "Blackburn with Darwen",
+      "property_type_name": "Terraced",
+      "sales_first": 984,
+      "sales_last": 929,
+      "median_first": 106000.0,
+      "median_last": 115000.0,
+      "growth_pct": 8.5
+    },
+    {
+      "district_name": "Wirral",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 821,
+      "sales_last": 573,
+      "median_first": 120000.0,
+      "median_last": 130000.0,
+      "growth_pct": 8.3
+    },
+    {
+      "district_name": "Halton",
+      "property_type_name": "Detached",
+      "sales_first": 350,
+      "sales_last": 401,
+      "median_first": 323497.5,
+      "median_last": 349995.0,
+      "growth_pct": 8.2
+    },
+    {
+      "district_name": "Preston",
+      "property_type_name": "Semi-detached",
+      "sales_first": 781,
+      "sales_last": 673,
+      "median_first": 185000.0,
+      "median_last": 200000.0,
+      "growth_pct": 8.1
+    },
+    {
+      "district_name": "West Lancashire",
+      "property_type_name": "Semi-detached",
+      "sales_first": 700,
+      "sales_last": 635,
+      "median_first": 205747.5,
+      "median_last": 222500.0,
+      "growth_pct": 8.1
+    },
+    {
+      "district_name": "Halton",
+      "property_type_name": "Semi-detached",
+      "sales_first": 608,
+      "sales_last": 526,
+      "median_first": 185000.0,
+      "median_last": 199450.0,
+      "growth_pct": 7.8
+    },
+    {
+      "district_name": "Ribble Valley",
+      "property_type_name": "Detached",
+      "sales_first": 516,
+      "sales_last": 419,
+      "median_first": 375000.0,
+      "median_last": 403750.0,
+      "growth_pct": 7.7
+    },
+    {
+      "district_name": "St. Helens",
+      "property_type_name": "Detached",
+      "sales_first": 440,
+      "sales_last": 434,
+      "median_first": 292995.0,
+      "median_last": 314995.0,
+      "growth_pct": 7.5
+    },
+    {
+      "district_name": "Liverpool",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1518,
+      "sales_last": 1275,
+      "median_first": 205000.0,
+      "median_last": 220000.0,
+      "growth_pct": 7.3
+    },
+    {
+      "district_name": "West Lancashire",
+      "property_type_name": "Terraced",
+      "sales_first": 343,
+      "sales_last": 313,
+      "median_first": 146500.0,
+      "median_last": 157000.0,
+      "growth_pct": 7.2
+    },
+    {
+      "district_name": "Chorley",
+      "property_type_name": "Semi-detached",
+      "sales_first": 591,
+      "sales_last": 511,
+      "median_first": 196000.0,
+      "median_last": 210000.0,
+      "growth_pct": 7.1
+    },
+    {
+      "district_name": "Fylde",
+      "property_type_name": "Semi-detached",
+      "sales_first": 572,
+      "sales_last": 433,
+      "median_first": 215000.0,
+      "median_last": 230000.0,
+      "growth_pct": 7.0
+    },
+    {
+      "district_name": "Sefton",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 742,
+      "sales_last": 564,
+      "median_first": 127000.0,
+      "median_last": 135750.0,
+      "growth_pct": 6.9
+    },
+    {
+      "district_name": "Cheshire East",
+      "property_type_name": "Detached",
+      "sales_first": 3159,
+      "sales_last": 2504,
+      "median_first": 402500.0,
+      "median_last": 430000.0,
+      "growth_pct": 6.8
+    },
+    {
+      "district_name": "Liverpool",
+      "property_type_name": "Terraced",
+      "sales_first": 2514,
+      "sales_last": 2099,
+      "median_first": 136000.0,
+      "median_last": 145000.0,
+      "growth_pct": 6.6
+    },
+    {
+      "district_name": "Preston",
+      "property_type_name": "Terraced",
+      "sales_first": 759,
+      "sales_last": 560,
+      "median_first": 121000.0,
+      "median_last": 129000.0,
+      "growth_pct": 6.6
+    },
+    {
+      "district_name": "Cheshire West and Chester",
+      "property_type_name": "Semi-detached",
+      "sales_first": 2047,
+      "sales_last": 1883,
+      "median_first": 230000.0,
+      "median_last": 245000.0,
+      "growth_pct": 6.5
+    },
+    {
+      "district_name": "Cheshire East",
+      "property_type_name": "Semi-detached",
+      "sales_first": 2412,
+      "sales_last": 2096,
+      "median_first": 248922.0,
+      "median_last": 264972.5,
+      "growth_pct": 6.4
+    },
+    {
+      "district_name": "Rossendale",
+      "property_type_name": "Semi-detached",
+      "sales_first": 310,
+      "sales_last": 253,
+      "median_first": 205000.0,
+      "median_last": 218000.0,
+      "growth_pct": 6.3
+    },
+    {
+      "district_name": "Rossendale",
+      "property_type_name": "Detached",
+      "sales_first": 262,
+      "sales_last": 196,
+      "median_first": 330000.0,
+      "median_last": 350000.0,
+      "growth_pct": 6.1
+    },
+    {
+      "district_name": "Cheshire East",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 729,
+      "sales_last": 582,
+      "median_first": 151000.0,
+      "median_last": 160000.0,
+      "growth_pct": 6.0
+    },
+    {
+      "district_name": "Sefton",
+      "property_type_name": "Terraced",
+      "sales_first": 819,
+      "sales_last": 706,
+      "median_first": 151000.0,
+      "median_last": 160000.0,
+      "growth_pct": 6.0
+    },
+    {
+      "district_name": "Trafford",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 745,
+      "sales_last": 616,
+      "median_first": 197000.0,
+      "median_last": 208750.0,
+      "growth_pct": 6.0
+    },
+    {
+      "district_name": "Knowsley",
+      "property_type_name": "Semi-detached",
+      "sales_first": 934,
+      "sales_last": 823,
+      "median_first": 185997.5,
+      "median_last": 197000.0,
+      "growth_pct": 5.9
+    },
+    {
+      "district_name": "Chorley",
+      "property_type_name": "Terraced",
+      "sales_first": 576,
+      "sales_last": 468,
+      "median_first": 146500.0,
+      "median_last": 155000.0,
+      "growth_pct": 5.8
+    },
+    {
+      "district_name": "Warrington",
+      "property_type_name": "Detached",
+      "sales_first": 899,
+      "sales_last": 686,
+      "median_first": 405000.0,
+      "median_last": 428497.5,
+      "growth_pct": 5.8
+    },
+    {
+      "district_name": "Burnley",
+      "property_type_name": "Detached",
+      "sales_first": 285,
+      "sales_last": 263,
+      "median_first": 265000.0,
+      "median_last": 279995.0,
+      "growth_pct": 5.7
+    },
+    {
+      "district_name": "Rochdale",
+      "property_type_name": "Terraced",
+      "sales_first": 1154,
+      "sales_last": 871,
+      "median_first": 143750.0,
+      "median_last": 152000.0,
+      "growth_pct": 5.7
+    },
+    {
+      "district_name": "Cheshire East",
+      "property_type_name": "Terraced",
+      "sales_first": 1683,
+      "sales_last": 1599,
+      "median_first": 195000.0,
+      "median_last": 206000.0,
+      "growth_pct": 5.6
+    },
+    {
+      "district_name": "Cheshire West and Chester",
+      "property_type_name": "Terraced",
+      "sales_first": 1320,
+      "sales_last": 1113,
+      "median_first": 180000.0,
+      "median_last": 190000.0,
+      "growth_pct": 5.6
+    },
+    {
+      "district_name": "Ribble Valley",
+      "property_type_name": "Terraced",
+      "sales_first": 331,
+      "sales_last": 313,
+      "median_first": 170500.0,
+      "median_last": 180000.0,
+      "growth_pct": 5.6
+    },
+    {
+      "district_name": "Blackburn with Darwen",
+      "property_type_name": "Detached",
+      "sales_first": 499,
+      "sales_last": 515,
+      "median_first": 275000.0,
+      "median_last": 289995.0,
+      "growth_pct": 5.5
+    },
+    {
+      "district_name": "Stockport",
+      "property_type_name": "Terraced",
+      "sales_first": 1219,
+      "sales_last": 1065,
+      "median_first": 220000.0,
+      "median_last": 232000.0,
+      "growth_pct": 5.5
+    },
+    {
+      "district_name": "Wigan",
+      "property_type_name": "Semi-detached",
+      "sales_first": 2141,
+      "sales_last": 1913,
+      "median_first": 190000.0,
+      "median_last": 200000.0,
+      "growth_pct": 5.3
+    },
+    {
+      "district_name": "Trafford",
+      "property_type_name": "Detached",
+      "sales_first": 479,
+      "sales_last": 460,
+      "median_first": 620000.0,
+      "median_last": 652500.0,
+      "growth_pct": 5.2
+    },
+    {
+      "district_name": "Manchester",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 2584,
+      "sales_last": 2153,
+      "median_first": 238000.0,
+      "median_last": 250000.0,
+      "growth_pct": 5.0
+    },
+    {
+      "district_name": "Oldham",
+      "property_type_name": "Detached",
+      "sales_first": 378,
+      "sales_last": 377,
+      "median_first": 347497.5,
+      "median_last": 365000.0,
+      "growth_pct": 5.0
+    },
+    {
+      "district_name": "St. Helens",
+      "property_type_name": "Terraced",
+      "sales_first": 909,
+      "sales_last": 678,
+      "median_first": 125000.0,
+      "median_last": 131250.0,
+      "growth_pct": 5.0
+    },
+    {
+      "district_name": "Wigan",
+      "property_type_name": "Terraced",
+      "sales_first": 1729,
+      "sales_last": 1357,
+      "median_first": 133500.0,
+      "median_last": 140000.0,
+      "growth_pct": 4.9
+    },
+    {
+      "district_name": "St. Helens",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1168,
+      "sales_last": 1049,
+      "median_first": 186000.0,
+      "median_last": 195000.0,
+      "growth_pct": 4.8
+    },
+    {
+      "district_name": "Wigan",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 293,
+      "sales_last": 218,
+      "median_first": 105000.0,
+      "median_last": 110000.0,
+      "growth_pct": 4.8
+    },
+    {
+      "district_name": "Westmorland and Furness",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 483,
+      "sales_last": 321,
+      "median_first": 162500.0,
+      "median_last": 170000.0,
+      "growth_pct": 4.6
+    },
+    {
+      "district_name": "Bolton",
+      "property_type_name": "Detached",
+      "sales_first": 788,
+      "sales_last": 749,
+      "median_first": 335000.0,
+      "median_last": 349995.0,
+      "growth_pct": 4.5
+    },
+    {
+      "district_name": "Manchester",
+      "property_type_name": "Terraced",
+      "sales_first": 1643,
+      "sales_last": 1338,
+      "median_first": 220000.0,
+      "median_last": 230000.0,
+      "growth_pct": 4.5
+    },
+    {
+      "district_name": "Tameside",
+      "property_type_name": "Detached",
+      "sales_first": 373,
+      "sales_last": 382,
+      "median_first": 340000.0,
+      "median_last": 355000.0,
+      "growth_pct": 4.4
+    },
+    {
+      "district_name": "Tameside",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1231,
+      "sales_last": 1077,
+      "median_first": 230000.0,
+      "median_last": 240000.0,
+      "growth_pct": 4.3
+    },
+    {
+      "district_name": "Tameside",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 239,
+      "sales_last": 201,
+      "median_first": 120000.0,
+      "median_last": 125000.0,
+      "growth_pct": 4.2
+    },
+    {
+      "district_name": "Tameside",
+      "property_type_name": "Terraced",
+      "sales_first": 1397,
+      "sales_last": 1139,
+      "median_first": 170000.0,
+      "median_last": 177000.0,
+      "growth_pct": 4.1
+    },
+    {
+      "district_name": "Bury",
+      "property_type_name": "Semi-detached",
+      "sales_first": 981,
+      "sales_last": 905,
+      "median_first": 249995.0,
+      "median_last": 260000.0,
+      "growth_pct": 4.0
+    },
+    {
+      "district_name": "Chorley",
+      "property_type_name": "Detached",
+      "sales_first": 616,
+      "sales_last": 563,
+      "median_first": 334000.0,
+      "median_last": 347500.0,
+      "growth_pct": 4.0
+    },
+    {
+      "district_name": "Hyndburn",
+      "property_type_name": "Detached",
+      "sales_first": 173,
+      "sales_last": 159,
+      "median_first": 249950.0,
+      "median_last": 259950.0,
+      "growth_pct": 4.0
+    },
+    {
+      "district_name": "Cheshire West and Chester",
+      "property_type_name": "Detached",
+      "sales_first": 2034,
+      "sales_last": 1693,
+      "median_first": 385000.0,
+      "median_last": 400000.0,
+      "growth_pct": 3.9
+    },
+    {
+      "district_name": "South Ribble",
+      "property_type_name": "Terraced",
+      "sales_first": 421,
+      "sales_last": 357,
+      "median_first": 142500.0,
+      "median_last": 148000.0,
+      "growth_pct": 3.9
+    },
+    {
+      "district_name": "South Ribble",
+      "property_type_name": "Detached",
+      "sales_first": 731,
+      "sales_last": 590,
+      "median_first": 300000.0,
+      "median_last": 311250.0,
+      "growth_pct": 3.8
+    },
+    {
+      "district_name": "Salford",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1223,
+      "sales_last": 1074,
+      "median_first": 251050.0,
+      "median_last": 260000.0,
+      "growth_pct": 3.6
+    },
+    {
+      "district_name": "Salford",
+      "property_type_name": "Terraced",
+      "sales_first": 1035,
+      "sales_last": 888,
+      "median_first": 201500.0,
+      "median_last": 208300.0,
+      "growth_pct": 3.4
+    },
+    {
+      "district_name": "Wirral",
+      "property_type_name": "Terraced",
+      "sales_first": 1311,
+      "sales_last": 1090,
+      "median_first": 145000.0,
+      "median_last": 150000.0,
+      "growth_pct": 3.4
+    },
+    {
+      "district_name": "Burnley",
+      "property_type_name": "Semi-detached",
+      "sales_first": 476,
+      "sales_last": 388,
+      "median_first": 169475.0,
+      "median_last": 175000.0,
+      "growth_pct": 3.3
+    },
+    {
+      "district_name": "Bolton",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 374,
+      "sales_last": 265,
+      "median_first": 110500.0,
+      "median_last": 114000.0,
+      "growth_pct": 3.2
+    },
+    {
+      "district_name": "Burnley",
+      "property_type_name": "Terraced",
+      "sales_first": 887,
+      "sales_last": 788,
+      "median_first": 85000.0,
+      "median_last": 87749.5,
+      "growth_pct": 3.2
+    },
+    {
+      "district_name": "Lancaster",
+      "property_type_name": "Terraced",
+      "sales_first": 685,
+      "sales_last": 582,
+      "median_first": 155000.0,
+      "median_last": 160000.0,
+      "growth_pct": 3.2
+    },
+    {
+      "district_name": "Bolton",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1339,
+      "sales_last": 1188,
+      "median_first": 209995.0,
+      "median_last": 216500.0,
+      "growth_pct": 3.1
+    },
+    {
+      "district_name": "Rochdale",
+      "property_type_name": "Detached",
+      "sales_first": 536,
+      "sales_last": 551,
+      "median_first": 320000.0,
+      "median_last": 330000.0,
+      "growth_pct": 3.1
+    },
+    {
+      "district_name": "Cumberland",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1601,
+      "sales_last": 1489,
+      "median_first": 165000.0,
+      "median_last": 170000.0,
+      "growth_pct": 3.0
+    },
+    {
+      "district_name": "Blackburn with Darwen",
+      "property_type_name": "Semi-detached",
+      "sales_first": 519,
+      "sales_last": 555,
+      "median_first": 175000.0,
+      "median_last": 180000.0,
+      "growth_pct": 2.9
+    },
+    {
+      "district_name": "Bury",
+      "property_type_name": "Terraced",
+      "sales_first": 942,
+      "sales_last": 803,
+      "median_first": 180000.0,
+      "median_last": 185000.0,
+      "growth_pct": 2.8
+    },
+    {
+      "district_name": "Wirral",
+      "property_type_name": "Semi-detached",
+      "sales_first": 2075,
+      "sales_last": 1840,
+      "median_first": 225000.0,
+      "median_last": 231250.0,
+      "growth_pct": 2.8
+    },
+    {
+      "district_name": "Westmorland and Furness",
+      "property_type_name": "Detached",
+      "sales_first": 1220,
+      "sales_last": 1021,
+      "median_first": 390000.0,
+      "median_last": 399950.0,
+      "growth_pct": 2.6
+    },
+    {
+      "district_name": "Lancaster",
+      "property_type_name": "Semi-detached",
+      "sales_first": 857,
+      "sales_last": 717,
+      "median_first": 200000.0,
+      "median_last": 205000.0,
+      "growth_pct": 2.5
+    },
+    {
+      "district_name": "Manchester",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1587,
+      "sales_last": 1323,
+      "median_first": 275000.0,
+      "median_last": 282000.0,
+      "growth_pct": 2.5
+    },
+    {
+      "district_name": "Wigan",
+      "property_type_name": "Detached",
+      "sales_first": 1269,
+      "sales_last": 984,
+      "median_first": 312500.0,
+      "median_last": 319975.0,
+      "growth_pct": 2.4
+    },
+    {
+      "district_name": "Oldham",
+      "property_type_name": "Semi-detached",
+      "sales_first": 953,
+      "sales_last": 886,
+      "median_first": 215000.0,
+      "median_last": 220000.0,
+      "growth_pct": 2.3
+    },
+    {
+      "district_name": "Cheshire West and Chester",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 639,
+      "sales_last": 487,
+      "median_first": 140000.0,
+      "median_last": 143000.0,
+      "growth_pct": 2.1
+    },
+    {
+      "district_name": "Sefton",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1942,
+      "sales_last": 1777,
+      "median_first": 223250.0,
+      "median_last": 227500.0,
+      "growth_pct": 1.9
+    },
+    {
+      "district_name": "Halton",
+      "property_type_name": "Terraced",
+      "sales_first": 517,
+      "sales_last": 458,
+      "median_first": 125000.0,
+      "median_last": 127000.0,
+      "growth_pct": 1.6
+    },
+    {
+      "district_name": "Stockport",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1925,
+      "sales_last": 1756,
+      "median_first": 305000.0,
+      "median_last": 310000.0,
+      "growth_pct": 1.6
+    },
+    {
+      "district_name": "Wyre",
+      "property_type_name": "Detached",
+      "sales_first": 724,
+      "sales_last": 643,
+      "median_first": 305000.0,
+      "median_last": 310000.0,
+      "growth_pct": 1.6
+    },
+    {
+      "district_name": "Stockport",
+      "property_type_name": "Detached",
+      "sales_first": 898,
+      "sales_last": 885,
+      "median_first": 500000.0,
+      "median_last": 504995.0,
+      "growth_pct": 1.0
+    },
+    {
+      "district_name": "Ribble Valley",
+      "property_type_name": "Semi-detached",
+      "sales_first": 342,
+      "sales_last": 303,
+      "median_first": 242995.0,
+      "median_last": 245000.0,
+      "growth_pct": 0.8
+    },
+    {
+      "district_name": "Fylde",
+      "property_type_name": "Detached",
+      "sales_first": 613,
+      "sales_last": 504,
+      "median_first": 338000.0,
+      "median_last": 340000.0,
+      "growth_pct": 0.6
+    },
+    {
+      "district_name": "Preston",
+      "property_type_name": "Detached",
+      "sales_first": 829,
+      "sales_last": 747,
+      "median_first": 320000.0,
+      "median_last": 322050.0,
+      "growth_pct": 0.6
+    },
+    {
+      "district_name": "Trafford",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1290,
+      "sales_last": 1282,
+      "median_first": 385000.0,
+      "median_last": 387000.0,
+      "growth_pct": 0.5
+    },
+    {
+      "district_name": "Warrington",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 312,
+      "sales_last": 241,
+      "median_first": 125000.0,
+      "median_last": 125590.0,
+      "growth_pct": 0.5
+    },
+    {
+      "district_name": "Wirral",
+      "property_type_name": "Detached",
+      "sales_first": 945,
+      "sales_last": 813,
+      "median_first": 365000.0,
+      "median_last": 367000.0,
+      "growth_pct": 0.5
+    },
+    {
+      "district_name": "Blackpool",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1101,
+      "sales_last": 900,
+      "median_first": 155000.0,
+      "median_last": 155000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Blackpool",
+      "property_type_name": "Terraced",
+      "sales_first": 965,
+      "sales_last": 734,
+      "median_first": 110000.0,
+      "median_last": 110000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Cumberland",
+      "property_type_name": "Detached",
+      "sales_first": 1342,
+      "sales_last": 1281,
+      "median_first": 290000.0,
+      "median_last": 290000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Hyndburn",
+      "property_type_name": "Semi-detached",
+      "sales_first": 368,
+      "sales_last": 313,
+      "median_first": 179975.0,
+      "median_last": 180000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Liverpool",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 1301,
+      "sales_last": 1118,
+      "median_first": 144950.0,
+      "median_last": 145000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Pendle",
+      "property_type_name": "Terraced",
+      "sales_first": 954,
+      "sales_last": 799,
+      "median_first": 110000.0,
+      "median_last": 110000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "South Ribble",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1027,
+      "sales_last": 805,
+      "median_first": 195000.0,
+      "median_last": 195000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Trafford",
+      "property_type_name": "Terraced",
+      "sales_first": 830,
+      "sales_last": 755,
+      "median_first": 325000.0,
+      "median_last": 325000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Westmorland and Furness",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1128,
+      "sales_last": 1050,
+      "median_first": 239975.0,
+      "median_last": 240000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Wyre",
+      "property_type_name": "Semi-detached",
+      "sales_first": 944,
+      "sales_last": 810,
+      "median_first": 180000.0,
+      "median_last": 180000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Wyre",
+      "property_type_name": "Terraced",
+      "sales_first": 424,
+      "sales_last": 317,
+      "median_first": 134950.0,
+      "median_last": 135000.0,
+      "growth_pct": 0.0
+    },
+    {
+      "district_name": "Blackpool",
+      "property_type_name": "Detached",
+      "sales_first": 268,
+      "sales_last": 206,
+      "median_first": 251495.0,
+      "median_last": 249999.5,
+      "growth_pct": -0.6
+    },
+    {
+      "district_name": "Bury",
+      "property_type_name": "Detached",
+      "sales_first": 531,
+      "sales_last": 476,
+      "median_first": 380000.0,
+      "median_last": 376425.0,
+      "growth_pct": -0.9
+    },
+    {
+      "district_name": "Westmorland and Furness",
+      "property_type_name": "Terraced",
+      "sales_first": 1460,
+      "sales_last": 1160,
+      "median_first": 161500.0,
+      "median_last": 160000.0,
+      "growth_pct": -0.9
+    },
+    {
+      "district_name": "Fylde",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 342,
+      "sales_last": 287,
+      "median_first": 146500.0,
+      "median_last": 145000.0,
+      "growth_pct": -1.0
+    },
+    {
+      "district_name": "Hyndburn",
+      "property_type_name": "Terraced",
+      "sales_first": 784,
+      "sales_last": 655,
+      "median_first": 100000.0,
+      "median_last": 99000.0,
+      "growth_pct": -1.0
+    },
+    {
+      "district_name": "Warrington",
+      "property_type_name": "Terraced",
+      "sales_first": 856,
+      "sales_last": 658,
+      "median_first": 175600.0,
+      "median_last": 173500.0,
+      "growth_pct": -1.2
+    },
+    {
+      "district_name": "Sefton",
+      "property_type_name": "Detached",
+      "sales_first": 812,
+      "sales_last": 810,
+      "median_first": 364997.5,
+      "median_last": 359995.0,
+      "growth_pct": -1.4
+    },
+    {
+      "district_name": "Bury",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 311,
+      "sales_last": 198,
+      "median_first": 130000.0,
+      "median_last": 128000.0,
+      "growth_pct": -1.5
+    },
+    {
+      "district_name": "Pendle",
+      "property_type_name": "Detached",
+      "sales_first": 216,
+      "sales_last": 179,
+      "median_first": 325000.0,
+      "median_last": 320000.0,
+      "growth_pct": -1.5
+    },
+    {
+      "district_name": "Warrington",
+      "property_type_name": "Semi-detached",
+      "sales_first": 1282,
+      "sales_last": 1090,
+      "median_first": 254600.0,
+      "median_last": 249997.5,
+      "growth_pct": -1.8
+    },
+    {
+      "district_name": "Chorley",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 155,
+      "sales_last": 107,
+      "median_first": 110000.0,
+      "median_last": 107500.0,
+      "growth_pct": -2.3
+    },
+    {
+      "district_name": "Salford",
+      "property_type_name": "Detached",
+      "sales_first": 407,
+      "sales_last": 309,
+      "median_first": 388000.0,
+      "median_last": 378400.0,
+      "growth_pct": -2.5
+    },
+    {
+      "district_name": "Stockport",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 614,
+      "sales_last": 532,
+      "median_first": 170000.0,
+      "median_last": 165250.0,
+      "growth_pct": -2.8
+    },
+    {
+      "district_name": "Oldham",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 169,
+      "sales_last": 104,
+      "median_first": 141000.0,
+      "median_last": 135000.0,
+      "growth_pct": -4.3
+    },
+    {
+      "district_name": "Cumberland",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 329,
+      "sales_last": 223,
+      "median_first": 107500.0,
+      "median_last": 102500.0,
+      "growth_pct": -4.7
+    },
+    {
+      "district_name": "Wyre",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 187,
+      "sales_last": 159,
+      "median_first": 110000.0,
+      "median_last": 100000.0,
+      "growth_pct": -9.1
+    },
+    {
+      "district_name": "Blackpool",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 274,
+      "sales_last": 175,
+      "median_first": 82750.0,
+      "median_last": 75000.0,
+      "growth_pct": -9.4
+    },
+    {
+      "district_name": "Liverpool",
+      "property_type_name": "Detached",
+      "sales_first": 413,
+      "sales_last": 344,
+      "median_first": 370000.0,
+      "median_last": 330000.0,
+      "growth_pct": -10.8
+    },
+    {
+      "district_name": "Preston",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 291,
+      "sales_last": 159,
+      "median_first": 110000.0,
+      "median_last": 93000.0,
+      "growth_pct": -15.5
+    },
+    {
+      "district_name": "Salford",
+      "property_type_name": "Flat/maisonette",
+      "sales_first": 1406,
+      "sales_last": 1177,
+      "median_first": 193000.0,
+      "median_last": 160000.0,
+      "growth_pct": -17.1
+    }
+  ],
+  "mix_top_district": [
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Detached",
+      "sales_count": 829,
+      "share_pct": 31.2,
+      "median_price": 320000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Flat/maisonette",
+      "sales_count": 291,
+      "share_pct": 10.9,
+      "median_price": 110000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Semi-detached",
+      "sales_count": 781,
+      "share_pct": 29.4,
+      "median_price": 185000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Terraced",
+      "sales_count": 759,
+      "share_pct": 28.5,
+      "median_price": 121000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Detached",
+      "sales_count": 747,
+      "share_pct": 34.9,
+      "median_price": 322050.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Flat/maisonette",
+      "sales_count": 159,
+      "share_pct": 7.4,
+      "median_price": 93000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Semi-detached",
+      "sales_count": 673,
+      "share_pct": 31.5,
+      "median_price": 200000.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Terraced",
+      "sales_count": 560,
+      "share_pct": 26.2,
+      "median_price": 129000.0
+    }
+  ],
+  "top_district_new_build_by_type": [
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Detached",
+      "sales_count": 829,
+      "new_build_sales": 426,
+      "new_build_pct": 51.4
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Flat/maisonette",
+      "sales_count": 291,
+      "new_build_sales": 87,
+      "new_build_pct": 29.9
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Semi-detached",
+      "sales_count": 781,
+      "new_build_sales": 136,
+      "new_build_pct": 17.4
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "property_type_name": "Terraced",
+      "sales_count": 759,
+      "new_build_sales": 69,
+      "new_build_pct": 9.1
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Detached",
+      "sales_count": 747,
+      "new_build_sales": 353,
+      "new_build_pct": 47.3
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Flat/maisonette",
+      "sales_count": 159,
+      "new_build_sales": 15,
+      "new_build_pct": 9.4
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Semi-detached",
+      "sales_count": 673,
+      "new_build_sales": 86,
+      "new_build_pct": 12.8
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "property_type_name": "Terraced",
+      "sales_count": 560,
+      "new_build_sales": 52,
+      "new_build_pct": 9.3
+    }
+  ],
+  "top_district_new_build_median": [
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "new_build_name": "Existing property",
+      "sales_count": 1942,
+      "median_price": 159475.0,
+      "share_pct": 73.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2022,
+      "new_build_name": "New build",
+      "sales_count": 718,
+      "median_price": 264995.0,
+      "share_pct": 27.0
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "new_build_name": "Existing property",
+      "sales_count": 1633,
+      "median_price": 178000.0,
+      "share_pct": 76.3
+    },
+    {
+      "district_name": "Preston",
+      "year": 2024,
+      "new_build_name": "New build",
+      "sales_count": 506,
+      "median_price": 299972.5,
+      "share_pct": 23.7
+    }
+  ],
+  "districts_below_sales_floor": [],
+  "sales_floor": 1000,
+  "years": [
+    2022,
+    2024
+  ],
+  "bootstrap": [
+    {
+      "area": "North West (all districts)",
+      "ci_low_pct": 4.8,
+      "ci_high_pct": 6.3
+    },
+    {
+      "area": "Preston",
+      "ci_low_pct": 9.3,
+      "ci_high_pct": 20.0
+    },
+    {
+      "area": "Bolton",
+      "ci_low_pct": 8.1,
+      "ci_high_pct": 14.2
+    },
+    {
+      "area": "Blackburn with Darwen",
+      "ci_low_pct": 6.7,
+      "ci_high_pct": 16.2
+    },
+    {
+      "area": "Salford",
+      "ci_low_pct": -3.7,
+      "ci_high_pct": 0.9
+    }
+  ],
+  "bootstrap_fixed_mix": [
+    {
+      "area": "West Lancashire",
+      "ci_low_pct": 4.5,
+      "ci_high_pct": 11.6
+    },
+    {
+      "area": "Rossendale",
+      "ci_low_pct": 3.8,
+      "ci_high_pct": 14.3
+    },
+    {
+      "area": "Blackburn with Darwen",
+      "ci_low_pct": 5.2,
+      "ci_high_pct": 12.6
+    },
+    {
+      "area": "Preston",
+      "ci_low_pct": 2.7,
+      "ci_high_pct": 11.1
+    },
+    {
+      "area": "Chorley",
+      "ci_low_pct": 2.4,
+      "ci_high_pct": 10.3
+    },
+    {
+      "area": "Bolton",
+      "ci_low_pct": 2.7,
+      "ci_high_pct": 8.4
+    }
+  ],
+  "bootstrap_note": "1000 resamples, seed 20261210, 95% range of the growth in median price"
+}

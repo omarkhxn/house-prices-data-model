@@ -1,0 +1,132 @@
+district_name,property_type_name,sales_first,sales_last,median_first,median_last,growth_pct
+Halton,Flat/maisonette,113,107,95000.0,120000.0,26.3
+Manchester,Detached,229,184,350000.0,408500.0,16.7
+Rochdale,Flat/maisonette,154,105,102725.0,118500.0,15.4
+Fylde,Terraced,326,228,160000.0,179000.0,11.9
+West Lancashire,Flat/maisonette,123,101,116500.0,129950.0,11.5
+West Lancashire,Detached,612,588,341997.5,380000.0,11.1
+Lancaster,Flat/maisonette,373,241,110000.0,122000.0,10.9
+Oldham,Terraced,1247,965,142000.0,157000.0,10.6
+Knowsley,Detached,463,496,285000.0,315000.0,10.5
+Knowsley,Terraced,584,486,125000.0,137625.0,10.1
+Pendle,Semi-detached,335,280,175000.0,191750.0,9.6
+Cumberland,Terraced,1732,1466,110000.0,119975.0,9.1
+Rochdale,Semi-detached,1137,914,202000.0,220000.0,8.9
+Lancaster,Detached,393,385,340000.0,369995.0,8.8
+Bolton,Terraced,1515,1089,138000.0,150000.0,8.7
+Rossendale,Terraced,580,525,138000.0,150000.0,8.7
+Blackburn with Darwen,Terraced,984,929,106000.0,115000.0,8.5
+Wirral,Flat/maisonette,821,573,120000.0,130000.0,8.3
+Halton,Detached,350,401,323497.5,349995.0,8.2
+Preston,Semi-detached,781,673,185000.0,200000.0,8.1
+West Lancashire,Semi-detached,700,635,205747.5,222500.0,8.1
+Halton,Semi-detached,608,526,185000.0,199450.0,7.8
+Ribble Valley,Detached,516,419,375000.0,403750.0,7.7
+St. Helens,Detached,440,434,292995.0,314995.0,7.5
+Liverpool,Semi-detached,1518,1275,205000.0,220000.0,7.3
+West Lancashire,Terraced,343,313,146500.0,157000.0,7.2
+Chorley,Semi-detached,591,511,196000.0,210000.0,7.1
+Fylde,Semi-detached,572,433,215000.0,230000.0,7.0
+Sefton,Flat/maisonette,742,564,127000.0,135750.0,6.9
+Cheshire East,Detached,3159,2504,402500.0,430000.0,6.8
+Liverpool,Terraced,2514,2099,136000.0,145000.0,6.6
+Preston,Terraced,759,560,121000.0,129000.0,6.6
+Cheshire West and Chester,Semi-detached,2047,1883,230000.0,245000.0,6.5
+Cheshire East,Semi-detached,2412,2096,248922.0,264972.5,6.4
+Rossendale,Semi-detached,310,253,205000.0,218000.0,6.3
+Rossendale,Detached,262,196,330000.0,350000.0,6.1
+Cheshire East,Flat/maisonette,729,582,151000.0,160000.0,6.0
+Sefton,Terraced,819,706,151000.0,160000.0,6.0
+Trafford,Flat/maisonette,745,616,197000.0,208750.0,6.0
+Knowsley,Semi-detached,934,823,185997.5,197000.0,5.9
+Chorley,Terraced,576,468,146500.0,155000.0,5.8
+Warrington,Detached,899,686,405000.0,428497.5,5.8
+Burnley,Detached,285,263,265000.0,279995.0,5.7
+Rochdale,Terraced,1154,871,143750.0,152000.0,5.7
+Cheshire East,Terraced,1683,1599,195000.0,206000.0,5.6
+Cheshire West and Chester,Terraced,1320,1113,180000.0,190000.0,5.6
+Ribble Valley,Terraced,331,313,170500.0,180000.0,5.6
+Blackburn with Darwen,Detached,499,515,275000.0,289995.0,5.5
+Stockport,Terraced,1219,1065,220000.0,232000.0,5.5
+Wigan,Semi-detached,2141,1913,190000.0,200000.0,5.3
+Trafford,Detached,479,460,620000.0,652500.0,5.2
+Manchester,Flat/maisonette,2584,2153,238000.0,250000.0,5.0
+Oldham,Detached,378,377,347497.5,365000.0,5.0
+St. Helens,Terraced,909,678,125000.0,131250.0,5.0
+Wigan,Terraced,1729,1357,133500.0,140000.0,4.9
+St. Helens,Semi-detached,1168,1049,186000.0,195000.0,4.8
+Wigan,Flat/maisonette,293,218,105000.0,110000.0,4.8
+Westmorland and Furness,Flat/maisonette,483,321,162500.0,170000.0,4.6
+Bolton,Detached,788,749,335000.0,349995.0,4.5
+Manchester,Terraced,1643,1338,220000.0,230000.0,4.5
+Tameside,Detached,373,382,340000.0,355000.0,4.4
+Tameside,Semi-detached,1231,1077,230000.0,240000.0,4.3
+Tameside,Flat/maisonette,239,201,120000.0,125000.0,4.2
+Tameside,Terraced,1397,1139,170000.0,177000.0,4.1
+Bury,Semi-detached,981,905,249995.0,260000.0,4.0
+Chorley,Detached,616,563,334000.0,347500.0,4.0
+Hyndburn,Detached,173,159,249950.0,259950.0,4.0
+Cheshire West and Chester,Detached,2034,1693,385000.0,400000.0,3.9
+South Ribble,Terraced,421,357,142500.0,148000.0,3.9
+South Ribble,Detached,731,590,300000.0,311250.0,3.8
+Salford,Semi-detached,1223,1074,251050.0,260000.0,3.6
+Salford,Terraced,1035,888,201500.0,208300.0,3.4
+Wirral,Terraced,1311,1090,145000.0,150000.0,3.4
+Burnley,Semi-detached,476,388,169475.0,175000.0,3.3
+Bolton,Flat/maisonette,374,265,110500.0,114000.0,3.2
+Burnley,Terraced,887,788,85000.0,87749.5,3.2
+Lancaster,Terraced,685,582,155000.0,160000.0,3.2
+Bolton,Semi-detached,1339,1188,209995.0,216500.0,3.1
+Rochdale,Detached,536,551,320000.0,330000.0,3.1
+Cumberland,Semi-detached,1601,1489,165000.0,170000.0,3.0
+Blackburn with Darwen,Semi-detached,519,555,175000.0,180000.0,2.9
+Bury,Terraced,942,803,180000.0,185000.0,2.8
+Wirral,Semi-detached,2075,1840,225000.0,231250.0,2.8
+Westmorland and Furness,Detached,1220,1021,390000.0,399950.0,2.6
+Lancaster,Semi-detached,857,717,200000.0,205000.0,2.5
+Manchester,Semi-detached,1587,1323,275000.0,282000.0,2.5
+Wigan,Detached,1269,984,312500.0,319975.0,2.4
+Oldham,Semi-detached,953,886,215000.0,220000.0,2.3
+Cheshire West and Chester,Flat/maisonette,639,487,140000.0,143000.0,2.1
+Sefton,Semi-detached,1942,1777,223250.0,227500.0,1.9
+Halton,Terraced,517,458,125000.0,127000.0,1.6
+Stockport,Semi-detached,1925,1756,305000.0,310000.0,1.6
+Wyre,Detached,724,643,305000.0,310000.0,1.6
+Stockport,Detached,898,885,500000.0,504995.0,1.0
+Ribble Valley,Semi-detached,342,303,242995.0,245000.0,0.8
+Fylde,Detached,613,504,338000.0,340000.0,0.6
+Preston,Detached,829,747,320000.0,322050.0,0.6
+Trafford,Semi-detached,1290,1282,385000.0,387000.0,0.5
+Warrington,Flat/maisonette,312,241,125000.0,125590.0,0.5
+Wirral,Detached,945,813,365000.0,367000.0,0.5
+Blackpool,Semi-detached,1101,900,155000.0,155000.0,0.0
+Blackpool,Terraced,965,734,110000.0,110000.0,0.0
+Cumberland,Detached,1342,1281,290000.0,290000.0,0.0
+Hyndburn,Semi-detached,368,313,179975.0,180000.0,0.0
+Liverpool,Flat/maisonette,1301,1118,144950.0,145000.0,0.0
+Pendle,Terraced,954,799,110000.0,110000.0,0.0
+South Ribble,Semi-detached,1027,805,195000.0,195000.0,0.0
+Trafford,Terraced,830,755,325000.0,325000.0,0.0
+Westmorland and Furness,Semi-detached,1128,1050,239975.0,240000.0,0.0
+Wyre,Semi-detached,944,810,180000.0,180000.0,0.0
+Wyre,Terraced,424,317,134950.0,135000.0,0.0
+Blackpool,Detached,268,206,251495.0,249999.5,-0.6
+Bury,Detached,531,476,380000.0,376425.0,-0.9
+Westmorland and Furness,Terraced,1460,1160,161500.0,160000.0,-0.9
+Fylde,Flat/maisonette,342,287,146500.0,145000.0,-1.0
+Hyndburn,Terraced,784,655,100000.0,99000.0,-1.0
+Warrington,Terraced,856,658,175600.0,173500.0,-1.2
+Sefton,Detached,812,810,364997.5,359995.0,-1.4
+Bury,Flat/maisonette,311,198,130000.0,128000.0,-1.5
+Pendle,Detached,216,179,325000.0,320000.0,-1.5
+Warrington,Semi-detached,1282,1090,254600.0,249997.5,-1.8
+Chorley,Flat/maisonette,155,107,110000.0,107500.0,-2.3
+Salford,Detached,407,309,388000.0,378400.0,-2.5
+Stockport,Flat/maisonette,614,532,170000.0,165250.0,-2.8
+Oldham,Flat/maisonette,169,104,141000.0,135000.0,-4.3
+Cumberland,Flat/maisonette,329,223,107500.0,102500.0,-4.7
+Wyre,Flat/maisonette,187,159,110000.0,100000.0,-9.1
+Blackpool,Flat/maisonette,274,175,82750.0,75000.0,-9.4
+Liverpool,Detached,413,344,370000.0,330000.0,-10.8
+Preston,Flat/maisonette,291,159,110000.0,93000.0,-15.5
+Salford,Flat/maisonette,1406,1177,193000.0,160000.0,-17.1

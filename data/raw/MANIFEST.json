@@ -1,0 +1,24 @@
+{
+  "downloaded_at_utc": "2026-12-10T13:53:04+00:00",
+  "files": [
+    {
+      "url": "http://prod1.publicdata.landregistry.gov.uk.s3-website-eu-west-1.amazonaws.com/pp-2022.csv",
+      "bytes": 187984456,
+      "sha256": "d40cbc334905ed6a188b09664959f720e58f7caca4495ba3771de5e8a28e9ef3"
+    },
+    {
+      "url": "http://prod1.publicdata.landregistry.gov.uk.s3-website-eu-west-1.amazonaws.com/pp-2023.csv",
+      "bytes": 150455790,
+      "sha256": "9cfc1761c021fd4c950c4be0cbfe0d7867f548fc1fbb48b7f6d15e4f6f9e27d5"
+    },
+    {
+      "url": "http://prod1.publicdata.landregistry.gov.uk.s3-website-eu-west-1.amazonaws.com/pp-2024.csv",
+      "bytes": 162693950,
+      "sha256": "093d062dc909703ac987b9006608a36939a3a65c8c831aecb0043c92a5ba76e9"
+    }
+  ],
+  "national_rows_downloaded": 2872634,
+  "subset_rows_kept": 380162,
+  "subset_file": "ppd_north_west_2022_2024.csv",
+  "subset_sha256": "052ccc06aec49233d566da877d72ee67800be0bc0aa0ba806bc845d66af50f4a"
+}

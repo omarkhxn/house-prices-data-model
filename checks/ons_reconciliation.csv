@@ -1,0 +1,71 @@
+year,lad_code,district,my_median,ons_median,median_gap_pct,my_sales,ons_sales,sales_gap_pct,reason
+2022,E06000008,Blackburn with Darwen,150000,150000,0.00,2084,2084,0.00,identical
+2022,E06000009,Blackpool,135000,135000,0.00,2608,2594,0.54,I count 14 more sales than ONS (+0.5%)
+2022,E08000001,Bolton,180000,180000,0.00,4016,4016,0.00,identical
+2022,E07000117,Burnley,130000,130000,0.00,1718,1714,0.23,I count 4 more sales than ONS (+0.2%)
+2022,E08000002,Bury,229000,229000,0.00,2765,2764,0.04,identical
+2022,E06000049,Cheshire East,283000,282748,0.09,7983,7976,0.09,I count 7 more sales than ONS (+0.1%); median differs by £252; a median moves when the set of sales differs
+2022,E06000050,Cheshire West and Chester,250000,250000,0.00,6040,6038,0.03,identical
+2022,E07000118,Chorley,200000,200000,0.00,1938,1938,0.00,identical
+2022,E06000063,Cumberland,165000,165000,0.00,5004,5004,0.00,identical
+2022,E07000119,Fylde,232500,232250,0.11,1853,1854,-0.05,I count 1 fewer sales than ONS (-0.1%); median differs by £250; a median moves when the set of sales differs
+2022,E06000006,Halton,173000,173000,0.00,1588,1581,0.44,I count 7 more sales than ONS (+0.4%)
+2022,E07000120,Hyndburn,130000,130000,0.00,1349,1349,0.00,identical
+2022,E08000011,Knowsley,180000,180000,0.00,2081,2087,-0.29,I count 6 fewer sales than ONS (-0.3%)
+2022,E07000121,Lancaster,186000,186000,0.00,2308,2304,0.17,I count 4 more sales than ONS (+0.2%)
+2022,E08000012,Liverpool,160000,160000,0.00,5746,5718,0.49,I count 28 more sales than ONS (+0.5%)
+2022,E08000003,Manchester,243318,243262,0.02,6043,6031,0.20,I count 12 more sales than ONS (+0.2%)
+2022,E08000004,Oldham,185000,185000,0.00,2747,2748,-0.04,identical
+2022,E07000122,Pendle,135975,135950,0.02,1552,1551,0.06,I count 1 more sales than ONS (+0.1%)
+2022,E07000123,Preston,181000,180000,0.56,2660,2630,1.14,"I count 30 more sales than ONS (+1.1%); median differs by £1,000; a median moves when the set of sales differs"
+2022,E07000124,Ribble Valley,266995,266995,0.00,1248,1249,-0.08,I count 1 fewer sales than ONS (-0.1%)
+2022,E08000005,Rochdale,185000,185000,0.00,2981,2979,0.07,I count 2 more sales than ONS (+0.1%)
+2022,E07000125,Rossendale,174575,174150,0.24,1212,1207,0.41,I count 5 more sales than ONS (+0.4%); median differs by £425; a median moves when the set of sales differs
+2022,E08000006,Salford,229000,229000,0.00,4071,4070,0.02,identical
+2022,E08000014,Sefton,212000,212000,0.00,4315,4324,-0.21,I count 9 fewer sales than ONS (-0.2%)
+2022,E07000126,South Ribble,209995,209995,0.00,2297,2305,-0.35,I count 8 fewer sales than ONS (-0.3%)
+2022,E08000013,St. Helens,170000,170000,0.00,2642,2643,-0.04,identical
+2022,E08000007,Stockport,290000,290000,0.00,4656,4656,0.00,identical
+2022,E08000008,Tameside,198250,198250,0.00,3240,3240,0.00,identical
+2022,E08000009,Trafford,340000,340000,0.00,3344,3346,-0.06,I count 2 fewer sales than ONS (-0.1%)
+2022,E06000007,Warrington,250000,250175,-0.07,3349,3346,0.09,I count 3 more sales than ONS (+0.1%); median differs by £175; a median moves when the set of sales differs
+2022,E07000127,West Lancashire,220000,220000,0.00,1778,1778,0.00,identical
+2022,E06000064,Westmorland and Furness,240000,240000,0.00,4291,4285,0.14,I count 6 more sales than ONS (+0.1%)
+2022,E08000010,Wigan,185000,185000,0.00,5432,5433,-0.02,identical
+2022,E08000015,Wirral,200000,200000,0.00,5152,5151,0.02,identical
+2022,E07000128,Wyre,194950,195000,-0.03,2279,2306,-1.17,I count 27 fewer sales than ONS (-1.2%)
+2024,E06000008,Blackburn with Darwen,167000,167000,0.00,2068,2069,-0.05,identical
+2024,E06000009,Blackpool,135000,135000,0.00,2015,2010,0.25,I count 5 more sales than ONS (+0.2%)
+2024,E08000001,Bolton,200500,200050,0.22,3291,3276,0.46,I count 15 more sales than ONS (+0.5%); median differs by £450; a median moves when the set of sales differs
+2024,E07000117,Burnley,130500,130000,0.38,1490,1480,0.68,I count 10 more sales than ONS (+0.7%); median differs by £500; a median moves when the set of sales differs
+2024,E08000002,Bury,240000,240000,0.00,2382,2381,0.04,identical
+2024,E06000049,Cheshire East,298000,295000,1.02,6781,6746,0.52,"I count 35 more sales than ONS (+0.5%); median differs by £3,000; a median moves when the set of sales differs"
+2024,E06000050,Cheshire West and Chester,260000,260000,0.00,5176,5159,0.33,I count 17 more sales than ONS (+0.3%)
+2024,E07000118,Chorley,220000,220000,0.00,1649,1601,3.00,I count 48 more sales than ONS (+3.0%)
+2024,E06000063,Cumberland,175000,175000,0.00,4459,4453,0.13,I count 6 more sales than ONS (+0.1%)
+2024,E07000119,Fylde,242000,242000,0.00,1452,1449,0.21,I count 3 more sales than ONS (+0.2%)
+2024,E06000006,Halton,187500,187500,0.00,1492,1487,0.34,I count 5 more sales than ONS (+0.3%)
+2024,E07000120,Hyndburn,132500,132500,0.00,1140,1138,0.18,I count 2 more sales than ONS (+0.2%)
+2024,E08000011,Knowsley,195000,194995,0.00,1896,1869,1.44,I count 27 more sales than ONS (+1.4%)
+2024,E07000121,Lancaster,199000,199000,0.00,1925,1924,0.05,I count 1 more sales than ONS (+0.1%)
+2024,E08000012,Liverpool,170000,170000,0.00,4836,4821,0.31,I count 15 more sales than ONS (+0.3%)
+2024,E08000003,Manchester,255000,255000,0.00,4998,4990,0.16,I count 8 more sales than ONS (+0.2%)
+2024,E08000004,Oldham,200000,200000,0.00,2332,2323,0.39,I count 9 more sales than ONS (+0.4%)
+2024,E07000122,Pendle,139950,139950,0.00,1296,1296,0.00,identical
+2024,E07000123,Preston,210000,208000,0.96,2139,2110,1.37,"I count 29 more sales than ONS (+1.4%); median differs by £2,000; a median moves when the set of sales differs"
+2024,E07000124,Ribble Valley,266250,266000,0.09,1086,1085,0.09,I count 1 more sales than ONS (+0.1%); median differs by £250; a median moves when the set of sales differs
+2024,E08000005,Rochdale,205000,205000,0.00,2441,2419,0.91,I count 22 more sales than ONS (+0.9%)
+2024,E07000125,Rossendale,184995,184972,0.01,1023,1022,0.10,I count 1 more sales than ONS (+0.1%)
+2024,E08000006,Salford,225000,225000,0.00,3448,3434,0.41,I count 14 more sales than ONS (+0.4%)
+2024,E08000014,Sefton,225000,224748,0.11,3857,3834,0.60,I count 23 more sales than ONS (+0.6%); median differs by £252; a median moves when the set of sales differs
+2024,E07000126,South Ribble,210000,210000,0.00,1838,1842,-0.22,I count 4 fewer sales than ONS (-0.2%)
+2024,E08000013,St. Helens,185000,185000,0.00,2255,2250,0.22,I count 5 more sales than ONS (+0.2%)
+2024,E08000007,Stockport,296000,296000,0.00,4238,4226,0.28,I count 12 more sales than ONS (+0.3%)
+2024,E08000008,Tameside,212000,212000,0.00,2799,2798,0.04,identical
+2024,E08000009,Trafford,356000,357000,-0.28,3113,3089,0.78,"I count 24 more sales than ONS (+0.8%); median differs by £1,000; a median moves when the set of sales differs"
+2024,E06000007,Warrington,250000,250000,0.00,2675,2673,0.07,I count 2 more sales than ONS (+0.1%)
+2024,E07000127,West Lancashire,242250,240000,0.94,1637,1621,0.99,"I count 16 more sales than ONS (+1.0%); median differs by £2,250; a median moves when the set of sales differs"
+2024,E06000064,Westmorland and Furness,242161,240000,0.90,3552,3542,0.28,"I count 10 more sales than ONS (+0.3%); median differs by £2,161; a median moves when the set of sales differs"
+2024,E08000010,Wigan,190000,190000,0.00,4472,4465,0.16,I count 7 more sales than ONS (+0.2%)
+2024,E08000015,Wirral,213500,213500,0.00,4316,4314,0.05,identical
+2024,E07000128,Wyre,197000,197000,0.00,1929,1931,-0.10,I count 2 fewer sales than ONS (-0.1%)

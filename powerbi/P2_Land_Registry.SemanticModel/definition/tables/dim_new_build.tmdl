@@ -1,0 +1,30 @@
+table dim_new_build
+
+	column new_build_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: new_build_key
+
+	column new_build_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: new_build_code
+
+	column new_build_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: new_build_name
+		sortByColumn: new_build_key
+
+	partition dim_new_build = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_new_build.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"new_build_key", Int64.Type}, {"new_build_code", type text}, {"new_build_name", type text}}, "en-US")
+				in
+				    Typed

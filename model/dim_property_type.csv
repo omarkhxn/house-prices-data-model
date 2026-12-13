@@ -1,0 +1,5 @@
+property_type_key,property_type_code,property_type_name,property_group
+1,D,Detached,House
+2,S,Semi-detached,House
+3,T,Terraced,House
+4,F,Flat/maisonette,Flat

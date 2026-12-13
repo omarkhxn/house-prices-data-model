@@ -1,0 +1,40 @@
+{
+  "median_tolerance_pct": 2.0,
+  "count_tolerance_pct": 5.0,
+  "current": {
+    "2022": {
+      "districts": 35,
+      "mean_abs_median_gap_pct": 0.0323819312469872,
+      "max_abs_median_gap_pct": 0.5555555555555536,
+      "worst_district": "Preston",
+      "max_abs_sales_gap_pct": 1.170858629661753,
+      "within_tolerance_median": 35,
+      "within_tolerance_sales": 35,
+      "my_sales": 114370,
+      "ons_sales": 114299
+    },
+    "2024": {
+      "districts": 35,
+      "mean_abs_median_gap_pct": 0.14077669999973935,
+      "max_abs_median_gap_pct": 1.016949152542379,
+      "worst_district": "Cheshire East",
+      "max_abs_sales_gap_pct": 2.998126171143034,
+      "within_tolerance_median": 35,
+      "within_tolerance_sales": 35,
+      "my_sales": 97496,
+      "ons_sales": 97127
+    }
+  },
+  "vintage_sep2023": {
+    "areas": 39,
+    "mean_abs_median_gap_pct": 3.2963111611013294,
+    "worst_area": "Preston",
+    "worst_gap_pct": 13.125000000000009,
+    "my_sales_all": 112483,
+    "ons_sales_all": 98151,
+    "my_sales_new": 12458,
+    "ons_sales_new": 4353,
+    "my_sales_existing": 100025,
+    "ons_sales_existing": 93798
+  }
+}

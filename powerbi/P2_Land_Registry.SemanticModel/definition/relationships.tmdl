@@ -1,0 +1,19 @@
+relationship fact_sales_to_dim_date
+	fromColumn: fact_sales.date_key
+	toColumn: dim_date.date_key
+
+relationship fact_sales_to_dim_location
+	fromColumn: fact_sales.location_key
+	toColumn: dim_location.location_key
+
+relationship fact_sales_to_dim_property_type
+	fromColumn: fact_sales.property_type_key
+	toColumn: dim_property_type.property_type_key
+
+relationship fact_sales_to_dim_tenure
+	fromColumn: fact_sales.tenure_key
+	toColumn: dim_tenure.tenure_key
+
+relationship fact_sales_to_dim_new_build
+	fromColumn: fact_sales.new_build_key
+	toColumn: dim_new_build.new_build_key

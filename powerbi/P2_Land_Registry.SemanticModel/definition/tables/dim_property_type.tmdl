@@ -1,0 +1,35 @@
+table dim_property_type
+
+	column property_type_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: property_type_key
+
+	column property_type_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: property_type_code
+
+	column property_type_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: property_type_name
+		sortByColumn: property_type_key
+
+	column property_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: property_group
+
+	partition dim_property_type = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_property_type.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"property_type_key", Int64.Type}, {"property_type_code", type text}, {"property_type_name", type text}, {"property_group", type text}}, "en-US")
+				in
+				    Typed

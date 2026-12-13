@@ -1,0 +1,13 @@
+property_type_name,year,sales_count,median_price
+Detached,2022,24702,350000.0
+Detached,2023,19709,360000.0
+Detached,2024,21797,360000.0
+Flat/maisonette,2022,14788,148000.0
+Flat/maisonette,2023,12004,145000.0
+Flat/maisonette,2024,11556,150000.0
+Semi-detached,2022,39445,217000.0
+Semi-detached,2023,31366,220000.0
+Semi-detached,2024,34792,226000.0
+Terraced,2022,35435,149500.0
+Terraced,2023,28339,150000.0
+Terraced,2024,29351,157000.0

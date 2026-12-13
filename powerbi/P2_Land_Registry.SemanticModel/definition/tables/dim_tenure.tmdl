@@ -1,0 +1,30 @@
+table dim_tenure
+
+	column tenure_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: tenure_key
+
+	column tenure_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: tenure_code
+
+	column tenure_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tenure_name
+		sortByColumn: tenure_key
+
+	partition dim_tenure = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_tenure.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"tenure_key", Int64.Type}, {"tenure_code", type text}, {"tenure_name", type text}}, "en-US")
+				in
+				    Typed

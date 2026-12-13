@@ -1,0 +1,8 @@
+{
+  "1 raw rows read": 380162,
+  "2 dropped: category B (non-standard sale)": 76867,
+  "3 dropped: price under 10000": 11,
+  "4 dropped: record status not A": 0,
+  "5 dropped: district not in region map": 0,
+  "6 fact_sales rows": 303284
+}

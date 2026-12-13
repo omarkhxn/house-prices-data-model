@@ -1,0 +1,34 @@
+id,group,description,problems,status
+K01,Keys,fact_sales: transaction_id is unique (the primary key),0,PASS
+K-dim_date,Keys,dim_date: date_key is unique and never null,0,PASS
+K-dim_location,Keys,dim_location: location_key is unique and never null,0,PASS
+K-dim_property_type,Keys,dim_property_type: property_type_key is unique and never null,0,PASS
+K-dim_tenure,Keys,dim_tenure: tenure_key is unique and never null,0,PASS
+K-dim_new_build,Keys,dim_new_build: new_build_key is unique and never null,0,PASS
+K02,Keys,dim_location: lad_code (the ONS code) is unique,0,PASS
+K03,Keys,dim_date: the date column is unique,0,PASS
+R-date_key,Referential integrity,every fact_sales.date_key exists in dim_date (no orphan fact rows),0,PASS
+R-location_key,Referential integrity,every fact_sales.location_key exists in dim_location (no orphan fact rows),0,PASS
+R-property_type_key,Referential integrity,every fact_sales.property_type_key exists in dim_property_type (no orphan fact rows),0,PASS
+R-tenure_key,Referential integrity,every fact_sales.tenure_key exists in dim_tenure (no orphan fact rows),0,PASS
+R-new_build_key,Referential integrity,every fact_sales.new_build_key exists in dim_new_build (no orphan fact rows),0,PASS
+N01,Completeness,fact_sales has no null in any column,0,PASS
+V01,Validity,every price is at least 10000 (the rule applied in the build),0,PASS
+V02,Validity,"no price above 20,000,000 (sanity ceiling)",0,PASS
+D01,Date dimension,dim_date has one row for every calendar day from 1 Jan of the first year to 31 Dec of the last,0,PASS
+D02,Date dimension,date_key equals the date written as yyyymmdd in every dim_date row,0,PASS
+U-dim_location,No orphan dimension rows,every dim_location row is used by at least one sale,0,PASS
+U-dim_property_type,No orphan dimension rows,every dim_property_type row is used by at least one sale,0,PASS
+U-dim_tenure,No orphan dimension rows,every dim_tenure row is used by at least one sale,0,PASS
+U-dim_new_build,No orphan dimension rows,every dim_new_build row is used by at least one sale,0,PASS
+G01,Geography,"dim_location holds every ONS district of the region, and only those",0,PASS
+G02,Geography,no sale was dropped because its district is missing from the region map (build_summary step 5 = 0),0,PASS
+T01,Totals reconcile,raw rows = rows now in fact_sales + every row the build dropped (build_summary),0,PASS
+T02,Totals reconcile,fact row count = rows counted straight from the raw file with the same rules (independent query),0,PASS
+T03,Totals reconcile,sum of price in the fact table = sum of price in the raw file with the same rules,0,PASS
+T04,Totals reconcile,sales count per year is the same in the fact table and the raw file (years that differ),0,PASS
+T05,Totals reconcile,sales count per property type is the same in the fact table and the raw file (types that differ),0,PASS
+W01,Method,"the fixed-mix median in the findings SQL equals an independent exact-fraction recomputation in Python, for every district and the region (and equal weights give the plain median)",0,PASS
+O01,ONS reconciliation,"my median price per district and year (2022, 2024) is within 2% of the ONS median, 35 districts (problems = district-years outside)",0,PASS
+O02,ONS reconciliation,my number of sales per district and year is within 5% of the ONS number of sales (problems = district-years outside),0,PASS
+S01,Source quality,the raw file has no duplicate transaction ids,0,PASS

@@ -1,0 +1,37 @@
+area_type,district_name,median_first,median_last_fixed_mix,fixed_mix_growth_pct,first_year_sales_covered_pct
+region,North West (all districts),208995.0,216595.0,3.6,100.0
+district,West Lancashire,220000.0,240000.0,9.1,100.0
+district,Rossendale,174575.0,190000.0,8.8,100.0
+district,Blackburn with Darwen,150000.0,162000.0,8.0,100.0
+district,Preston,181000.0,195000.0,7.7,100.0
+district,Chorley,200000.0,215000.0,7.5,100.0
+district,Cheshire East,283000.0,303000.0,7.1,100.0
+district,Rochdale,185000.0,198000.0,7.0,100.0
+district,Liverpool,160000.0,170000.0,6.3,100.0
+district,Bolton,180000.0,191000.0,6.1,100.0
+district,St. Helens,170000.0,180000.0,5.9,100.0
+district,Knowsley,180000.0,190000.0,5.6,100.0
+district,Wirral,200000.0,210000.0,5.0,100.0
+district,Tameside,198250.0,208000.0,4.9,100.0
+district,Manchester,243318.0,255000.0,4.8,100.0
+district,Cheshire West and Chester,250000.0,260000.0,4.0,100.0
+district,Halton,173000.0,180000.0,4.0,100.0
+district,Oldham,185000.0,192000.0,3.8,100.0
+district,Sefton,212000.0,220000.0,3.8,100.0
+district,Fylde,232500.0,240000.0,3.2,100.0
+district,Lancaster,186000.0,192000.0,3.2,100.0
+district,Bury,229000.0,236000.0,3.1,100.0
+district,Cumberland,165000.0,170000.0,3.0,100.0
+district,Ribble Valley,266995.0,275000.0,3.0,100.0
+district,Pendle,135975.0,139950.0,2.9,100.0
+district,Trafford,340000.0,350000.0,2.9,100.0
+district,Wigan,185000.0,190000.0,2.7,100.0
+district,Burnley,130000.0,132995.0,2.3,100.0
+district,Stockport,290000.0,292500.0,0.9,100.0
+district,Warrington,250000.0,252000.0,0.8,100.0
+district,Hyndburn,130000.0,130000.0,0.0,100.0
+district,South Ribble,209995.0,210000.0,0.0,100.0
+district,Westmorland and Furness,240000.0,240000.0,0.0,100.0
+district,Wyre,194950.0,192000.0,-1.5,100.0
+district,Salford,229000.0,225000.0,-1.7,100.0
+district,Blackpool,135000.0,132500.0,-1.9,100.0

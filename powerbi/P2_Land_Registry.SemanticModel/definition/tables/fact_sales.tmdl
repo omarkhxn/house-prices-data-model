@@ -1,0 +1,183 @@
+table fact_sales
+
+	column transaction_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: transaction_id
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column location_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: location_key
+
+	column property_type_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: property_type_key
+
+	column tenure_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: tenure_key
+
+	column new_build_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: new_build_key
+
+	column price
+		dataType: int64
+		formatString: \£#,0
+		summarizeBy: none
+		sourceColumn: price
+
+	/// How many sales are in the current filter. Each row of the fact table is one sale, so counting rows counts sales.
+	measure 'Sales Count' = COUNTROWS ( fact_sales )
+		formatString: #,0
+		displayFolder: 1 Volume
+
+	/// All the money paid in the sales in the current filter.
+	measure 'Total Sales Value' = SUM ( fact_sales[price] )
+		formatString: \£#,0
+		displayFolder: 1 Volume
+
+	/// Total value divided by number of sales (the mean).
+	measure 'Average Price' = DIVIDE ( [Total Sales Value], [Sales Count] )
+		formatString: \£#,0
+		displayFolder: 2 Price
+
+	/// The middle price: half of the sales were cheaper and half dearer.
+	measure 'Median Price' = MEDIAN ( fact_sales[price] )
+		formatString: \£#,0
+		displayFolder: 2 Price
+
+	/// The median price for the same dates one year earlier. Shows only when one year is in context.
+	measure 'Median Price PY' =
+			IF (
+			    HASONEVALUE ( dim_date[year] ),
+			    CALCULATE ( [Median Price], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			)
+		formatString: \£#,0
+		displayFolder: 3 Change over time
+
+	/// Percentage change of the median price compared with the same period last year. Shows only when one year is in context (a year slicer, or a month on a chart axis).
+	measure 'Median Price YoY %' =
+			IF (
+			    HASONEVALUE ( dim_date[year] ),
+			    DIVIDE ( [Median Price] - [Median Price PY], [Median Price PY] )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Change over time
+
+	/// Percentage change in the number of sales compared with the same period last year. Same one-year guard as Median Price YoY %.
+	measure 'Sales Count YoY %' =
+			VAR SalesPY =
+			    CALCULATE ( [Sales Count], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			RETURN
+			    IF ( HASONEVALUE ( dim_date[year] ), DIVIDE ( [Sales Count] - SalesPY, SalesPY ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Change over time
+
+	/// Change in the median price from the first year in the data to the last year, for whatever district or property type is selected.
+	measure 'Price Growth Full Period %' =
+			VAR FirstYear =
+			    CALCULATE ( MIN ( dim_date[year] ), REMOVEFILTERS ( dim_date ) )
+			VAR LastYear =
+			    CALCULATE ( MAX ( dim_date[year] ), REMOVEFILTERS ( dim_date ) )
+			VAR PriceFirst =
+			    CALCULATE ( [Median Price], REMOVEFILTERS ( dim_date ), dim_date[year] = FirstYear )
+			VAR PriceLast =
+			    CALCULATE ( [Median Price], REMOVEFILTERS ( dim_date ), dim_date[year] = LastYear )
+			RETURN
+			    DIVIDE ( PriceLast - PriceFirst, PriceFirst )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Change over time
+
+	/// Change in the median price from the first year to the last year if the mix of property types had stayed the same as in the first year. It reweights the last year's sales so each type has the share it had in the first year, then takes the median of those reweighted prices and compares it with the first year's median.
+	measure 'Price Growth Fixed Mix %' =
+			VAR FirstYear =
+			    CALCULATE ( MIN ( dim_date[year] ), REMOVEFILTERS ( dim_date ) )
+			VAR LastYear =
+			    CALCULATE ( MAX ( dim_date[year] ), REMOVEFILTERS ( dim_date ) )
+			VAR MedianFirst =
+			    CALCULATE ( [Median Price], REMOVEFILTERS ( dim_date ), dim_date[year] = FirstYear )
+			VAR TypeCounts =
+			    ADDCOLUMNS (
+			        VALUES ( dim_property_type[property_type_key] ),
+			        "@First", CALCULATE ( COUNTROWS ( fact_sales ), REMOVEFILTERS ( dim_date ), dim_date[year] = FirstYear ),
+			        "@Last", CALCULATE ( COUNTROWS ( fact_sales ), REMOVEFILTERS ( dim_date ), dim_date[year] = LastYear )
+			    )
+			VAR TypesInBoth =
+			    FILTER ( TypeCounts, [@First] > 0 && [@Last] > 0 )
+			VAR TotalFirst = SUMX ( TypesInBoth, [@First] )
+			VAR TotalLast = SUMX ( TypesInBoth, [@Last] )
+			VAR Weighted =
+			    CALCULATETABLE (
+			        ADDCOLUMNS (
+			            SUMMARIZE ( fact_sales, dim_property_type[property_type_key], fact_sales[price] ),
+			            "@Weight",
+			                VAR TypeKey = dim_property_type[property_type_key]
+			                VAR TypeFirst = SUMX ( FILTER ( TypesInBoth, dim_property_type[property_type_key] = TypeKey ), [@First] )
+			                VAR TypeLast = SUMX ( FILTER ( TypesInBoth, dim_property_type[property_type_key] = TypeKey ), [@Last] )
+			                RETURN
+			                    IF (
+			                        TypeLast > 0,
+			                        CALCULATE ( COUNTROWS ( fact_sales ) ) * DIVIDE ( TypeFirst / TotalFirst, TypeLast / TotalLast ),
+			                        0
+			                    )
+			        ),
+			        REMOVEFILTERS ( dim_date ),
+			        dim_date[year] = LastYear
+			    )
+			VAR Cumulative =
+			    ADDCOLUMNS (
+			        Weighted,
+			        "@Cum",
+			            VAR P = fact_sales[price]
+			            RETURN SUMX ( FILTER ( Weighted, fact_sales[price] <= P ), [@Weight] )
+			    )
+			VAR TotalWeight = SUMX ( Weighted, [@Weight] )
+			VAR Slack = TotalWeight * 0.000000001
+			VAR LowerMedian =
+			    MINX ( FILTER ( Cumulative, [@Cum] >= TotalWeight / 2 - Slack ), fact_sales[price] )
+			VAR UpperMedian =
+			    MINX ( FILTER ( Cumulative, [@Cum] > TotalWeight / 2 + Slack ), fact_sales[price] )
+			RETURN
+			    IF ( TotalWeight > 0, DIVIDE ( ( LowerMedian + UpperMedian ) / 2, MedianFirst ) - 1 )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Change over time
+
+	/// Each property type's share of all the sales currently selected.
+	measure 'Share of Sales %' = DIVIDE ( [Sales Count], CALCULATE ( [Sales Count], ALLSELECTED ( dim_property_type ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparison
+
+	/// How far a district's median price sits above (positive) or below (negative) the median for the whole region, in the same period and property type.
+	measure 'Median Price vs Region %' = DIVIDE ( [Median Price], CALCULATE ( [Median Price], REMOVEFILTERS ( dim_location ) ) ) - 1
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparison
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\fact_sales.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"transaction_id", type text}, {"date_key", Int64.Type}, {"location_key", Int64.Type}, {"property_type_key", Int64.Type}, {"tenure_key", Int64.Type}, {"new_build_key", Int64.Type}, {"price", Int64.Type}}, "en-US")
+				in
+				    Typed

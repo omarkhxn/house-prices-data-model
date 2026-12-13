@@ -1,0 +1,36 @@
+location_key,lad_code,district_name,region_code,region_name
+1,E06000006,Halton,E12000002,North West
+2,E06000007,Warrington,E12000002,North West
+3,E06000008,Blackburn with Darwen,E12000002,North West
+4,E06000009,Blackpool,E12000002,North West
+5,E06000049,Cheshire East,E12000002,North West
+6,E06000050,Cheshire West and Chester,E12000002,North West
+7,E06000063,Cumberland,E12000002,North West
+8,E06000064,Westmorland and Furness,E12000002,North West
+9,E07000117,Burnley,E12000002,North West
+10,E07000118,Chorley,E12000002,North West
+11,E07000119,Fylde,E12000002,North West
+12,E07000120,Hyndburn,E12000002,North West
+13,E07000121,Lancaster,E12000002,North West
+14,E07000122,Pendle,E12000002,North West
+15,E07000123,Preston,E12000002,North West
+16,E07000124,Ribble Valley,E12000002,North West
+17,E07000125,Rossendale,E12000002,North West
+18,E07000126,South Ribble,E12000002,North West
+19,E07000127,West Lancashire,E12000002,North West
+20,E07000128,Wyre,E12000002,North West
+21,E08000001,Bolton,E12000002,North West
+22,E08000002,Bury,E12000002,North West
+23,E08000003,Manchester,E12000002,North West
+24,E08000004,Oldham,E12000002,North West
+25,E08000005,Rochdale,E12000002,North West
+26,E08000006,Salford,E12000002,North West
+27,E08000007,Stockport,E12000002,North West
+28,E08000008,Tameside,E12000002,North West
+29,E08000009,Trafford,E12000002,North West
+30,E08000010,Wigan,E12000002,North West
+31,E08000011,Knowsley,E12000002,North West
+32,E08000012,Liverpool,E12000002,North West
+33,E08000013,St. Helens,E12000002,North West
+34,E08000014,Sefton,E12000002,North West
+35,E08000015,Wirral,E12000002,North West

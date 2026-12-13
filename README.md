@@ -1,5 +1,7 @@
 # A documented data model and Power BI dashboard: North West house prices, 2022 to 2024
 
+> **In plain words:** A Power BI dashboard of 303,284 North West house sales. My prices match the published ONS figures within 1.02%. Preston looks like the fastest riser, but it is 4th once you compare the same types of home.
+
 **Question:** where are house prices rising fastest in the North West of England, once the mix of homes sold is held fixed?
 **Data:** HM Land Registry Price Paid Data and the ONS district to region lookup, checked against the ONS published district medians. All public, under the Open Government Licence. See `data/SOURCES.md`.
 **What I built:** a documented star schema, a data-quality test suite that I also tested, eleven DAX measures, a Power BI project, and a one-page report.
